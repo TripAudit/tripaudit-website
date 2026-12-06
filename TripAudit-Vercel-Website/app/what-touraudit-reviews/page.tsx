@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import ContentPage from "../components/ContentPage";
 
 export const metadata: Metadata = {
@@ -20,6 +21,7 @@ export default function ReviewsPage() {
     </div>
     <section><h2>What TourAudit does not independently verify</h2><p>TourAudit does not independently confirm live schedules, availability, ticket inventory, attraction closures, weather, strikes, supplier conditions or every destination-specific fact. These can change after an itinerary is prepared and must be checked through appropriate current sources.</p></section>
     <section><h2>Can every possible concern be detected?</h2><p>No. The review depends on the text submitted and may not identify every issue. A finding may also be irrelevant when the consultant knows about an arrangement that is not written in the itinerary.</p></section>
+    <p>For a step-by-step workflow, see <Link href="/insights/how-to-review-a-travel-itinerary-before-sending">how to review a travel itinerary before sending it</Link>.</p>
     <aside className="principle"><h2>What remains with the consultant</h2><p>The consultant decides which findings matter, confirms current operating information and approves the final plan. TourAudit supports that review; it does not replace professional judgment.</p></aside>
   </ContentPage>;
 }
