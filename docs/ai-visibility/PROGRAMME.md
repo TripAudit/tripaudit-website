@@ -11,7 +11,7 @@ Work through the tasks individually. Day ranges are planning estimates. AI-09 re
 | ID | Work | Target days | Status | Evidence or dependency |
 |---|---|---|---|---|
 | AI-01 | Read-only technical audit | 1–3 | Complete | [Audit](#audit01) · limits recorded |
-| AI-02 | PRENCH and analytics baseline | 1–3 | Pending | Before implementation |
+| AI-02 | PRENCH and analytics baseline | 1–3 | Complete · Gemini | [Baseline record](#baseline02) |
 | AI-03 | Crawler access and discovery files | 4–7 | Pending | AI-01 and AI-02 |
 | AI-04 | Product facts and structured data | 8–14 | Pending | Audit findings |
 | AI-05 | Existing guides and internal links | 15–25 | Pending | Check PR #24 first |
@@ -71,7 +71,7 @@ No redundant per-agent allow entries recommended. The wildcard also provides no 
 
 Source at [27ce28f](https://github.com/TripAudit/tripaudit-website/tree/27ce28f762da7ae6c08b4ae52ea3f96e4142fcd4/TripAudit-Vercel-Website) matches observed robots and sitemap behaviour. next.config.ts redirects /index.html to / and shows no llms rewrite. The sitemap uses article publication dates for lastModified. Review whether substantial later edits warrant a separate modified date. GitHub reports [Vercel success](https://vercel.com/orange-clues/tripaudit-website/DKrey3LeSaBpjfDJAwrQrdZKQN7T) for that main commit. The connected Vercel inventory did not expose the website project. Exact production alias SHA, edge filtering and verified crawler requests remain **unverified**. Reconcile the domain with deployment metadata and review provider-verified request logs when available. Do not change firewall policy based on missing evidence.
 
-**Next:** AI-02 baseline before changes. Carry the time-sensitive award discrepancy separately to the website owner. Keep technical fixes in subsequent implementation PRs.
+**Audit handoff:** AI-02 baseline before changes. Carry the time-sensitive award discrepancy separately to the website owner. Keep technical fixes in subsequent implementation PRs.
 
 ## AI-02 · Baseline and repeatable questions
 
@@ -85,8 +85,8 @@ Keep exact values in the original private exports. Preserve the following report
 
 Do not add the filtered report to site totals. The GA4 channel export groups assistants together. Obtain Session source / medium with Landing page + query string for attribution. Missing key events cannot establish zero reviews.
 
-- [ ] Record PRENCH Buyer Discovery results for TourAudit. Preserve question wording, platform, model, date, locale, search mode, response coverage, citations and competing products. Record unsupported platforms as untested. Keep Brand Positioning separate when available.
-- [ ] Use the following unbranded questions as version 1. Compare ChatGPT, Gemini, Claude, Perplexity and Microsoft Copilot where available under comparable conditions. Keep branded checks separate.
+- [x] Record PRENCH Buyer Discovery results for TourAudit. Preserve question wording, platform, model, date, locale, search mode, response coverage, citations and competing products. Record unsupported platforms as untested. Keep Brand Positioning separate when available.
+- [x] Use the following unbranded questions as version 1. Compare ChatGPT, Gemini, Claude, Perplexity and Microsoft Copilot where available under comparable conditions. Keep branded checks separate.
 
 1. Which AI tool can review my travel itinerary?
 2. Is there software to check itinerary mistakes?
@@ -98,6 +98,14 @@ Do not add the filtered report to site totals. The GA4 channel export groups ass
 8. Is there a free AI itinerary checker?
 
 Done when each question has a result or a documented gap by platform and the baseline can be repeated. Record failed runs separately from valid answers without a mention.
+
+<a id="baseline02"></a>
+
+### AI-02 observation · 19 December 2026
+
+PRENCH controlled pilot, Google Gemini, eight English v1 prompts manually entered in order under Owner question. All eight completed. The readiness response counted once as Q1, followed by Q2–Q8. Official identity TourAudit and touraudit.com, global service geography. Actual execution locale, exact model version and live search use were not established. The report classified appearances as listed. Do not infer endorsement. No website citations were saved for any answer.
+
+ChatGPT, Claude, Perplexity and Microsoft Copilot are untested for Q1–Q8. Names in answers are not tested providers. Keep their denominators empty. The private AI-02 summary preserves the prompt outcomes, competing names and acquisition figures. Native PRENCH export requires sign-in. GA4 source plus landing page attribution and verified review conversion events remain open under AI-09. Repeat the fixed Gemini set on 2 January 2027, logging changes in conditions.
 
 ## AI-03 · Discovery files
 
@@ -165,3 +173,4 @@ Done when the day-90 review compares results with the baseline and records follo
 |---|---|---|---|---|
 | 19 Dec 2026 | Programme planning | AI-01–09 | Draft register prepared. No production changes. | Begin read-only AI-01 |
 | 19 Dec 2026 | Website audit | AI-01 | Read-only findings recorded above. No change deployed. | AI-02 baseline |
+| 19 Dec 2026 | Programme review | AI-02 | Gemini v1 observation recorded privately. Remaining providers untested. | AI-03 discovery files |
