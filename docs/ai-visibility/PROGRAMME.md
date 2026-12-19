@@ -10,7 +10,7 @@ Work through the tasks individually. Day ranges are planning estimates. AI-09 re
 
 | ID | Work | Target days | Status | Evidence or dependency |
 |---|---|---|---|---|
-| AI-01 | Read-only technical audit | 1–3 | Pending | Start here |
+| AI-01 | Read-only technical audit | 1–3 | Complete | [Audit](#audit01) · limits recorded |
 | AI-02 | PRENCH and analytics baseline | 1–3 | Pending | Before implementation |
 | AI-03 | Crawler access and discovery files | 4–7 | Pending | AI-01 and AI-02 |
 | AI-04 | Product facts and structured data | 8–14 | Pending | Audit findings |
@@ -26,12 +26,52 @@ Update the row after each review. Use Pending, In progress, Blocked, Deferred or
 
 Source snapshot [27ce28f](https://github.com/TripAudit/tripaudit-website/commit/27ce28f762da7ae6c08b4ae52ea3f96e4142fcd4) includes Next.js routes in TripAudit-Vercel-Website/app. The robots.ts rule allows all agents at / and references the sitemap. sitemap.ts uses published content data. No static public/llms.txt was found in that project directory. These observations do not establish live behaviour.
 
-- [ ] Compare the deployed revision with source. Inspect live /robots.txt, /sitemap.xml and /llms.txt for status, redirects, content type and body. Check alternate routes and rewrites before recording a file as missing.
-- [ ] Review access for OAI-SearchBot, Googlebot, Bingbot, PerplexityBot and Claude-SearchBot against current provider documentation. Inspect existing delivery logs where available. Distinguish crawler rules from actual delivery, and search access from training preferences.
-- [ ] Check homepage, product, FAQ, Insights, both leading guides and a worked example. Inspect rendered text, canonical URLs, indexing and snippet directives, structured data, mobile usability and internal links. Compare sitemap URLs with published pages and Search Console indexing evidence.
-- [ ] Record each result as verified, missing, incorrect, optional or unverified. Include URL, date, evidence, likely impact and proposed action. Flag unavailable evidence explicitly.
+- [x] Compare the deployed revision with source. Inspect live /robots.txt, /sitemap.xml and /llms.txt for status, redirects, content type and body. Check alternate routes and rewrites before recording a file as missing.
+- [x] Review access for OAI-SearchBot, Googlebot, Bingbot, PerplexityBot and Claude-SearchBot against current provider documentation. Inspect existing delivery logs where available. Distinguish crawler rules from actual delivery, and search access from training preferences.
+- [x] Check homepage, product, FAQ, Insights, both leading guides and a worked example. Inspect rendered text, canonical URLs, indexing and snippet directives, structured data, mobile usability and internal links. Compare sitemap URLs with published pages and Search Console indexing evidence.
+- [x] Record each result as verified, missing, incorrect, optional or unverified. Include URL, date, evidence, likely impact and proposed action. Flag unavailable evidence explicitly.
 
 Done when the audit lists findings in priority order with a recommendation for each. No deployment, configuration change, live itinerary submission or private application testing.
+
+<a id="audit01"></a>
+
+## AI-01 audit record · 19 December 2026
+
+**Complete as a read-only assessment.** No site, crawler, account or deployment settings changed. No paid requests or itinerary submissions. No confirmed crawl block in the public pages checked. This does not prove that any provider fetched, indexed or recommended TourAudit.
+
+### Priority findings
+
+| Priority and status | Evidence | Recommended action |
+|---|---|---|
+| High · inconsistent public instructions | [Home](https://www.touraudit.com/) asks for “amazon feedback” and describes email as voluntary. [Award](https://www.touraudit.com/best-feedback-award) and [terms](https://www.touraudit.com/best-feedback-award-terms) describe opt-in, email and consent for entry, with no keyword required. Ordinary feedback is separate. | Confirm the active process with the product owner and align the three pages before the advertised 31 December close. Do not expose real submissions. |
+| Medium · incorrect canonical targets | Both award URLs return 200 and declare the homepage canonical despite distinct content. Neither is in the sitemap. | Decide whether these temporary pages should appear in search. Use self-canonicals for distinct content and include only intended indexable pages in the sitemap. Use an explicit noindex if exclusion is intended. Check after expiry. |
+| Medium · mobile product prominence | On the homepage the award precedes the product heading. In the static layout the heading began about 746 px down at 320 px wide and 704 px at 390 px. | Consider a compact link below the product introduction. Retest with site scripts, fonts and a real handset. This is a usability observation, not a ranking diagnosis. |
+| Medium · metadata opportunity | Organization and WebSite JSON-LD appear throughout. FAQPage on FAQ, WebPage on Why TourAudit and BlogPosting on two of three updates. All 19 Insights pages have only the shared types. No SoftwareApplication or BreadcrumbList detected. | AI-04 should check the visible product facts and assess appropriate product, article and breadcrumb markup. Missing optional markup is not a crawler error. |
+| Low · optional experiment | [llms.txt](https://www.touraudit.com/llms.txt) and [llms-full.txt](https://www.touraudit.com/llms-full.txt) both delivered HTML 404 responses directly. | AI-03 may test a short curated file after baseline. Defer the full mirror. Do not assume a citation benefit. |
+
+### Delivery and discovery checks
+
+- Verified by public GET on www.touraudit.com. [robots.txt](https://www.touraudit.com/robots.txt) returned 200 text/plain without redirect. Its only group is User-Agent * with Allow / and the correct HTTPS sitemap reference. [sitemap.xml](https://www.touraudit.com/sitemap.xml) returned 200 application/xml directly. It listed 33 distinct public URLs comprising 11 main routes, three updates and 19 guides. No app or report URL was listed.
+- All 33 returned 200 directly. Each had a self-canonical after normalising the root slash, one H1, one description and server-delivered text. No X-Robots-Tag, restrictive robots or Googlebot meta, noindex, nosnippet, max-snippet or data-nosnippet found. JSON-LD parsed successfully. Parsing alone does not confirm rich result eligibility.
+- Extracted same-host anchor destinations from the 33 responses, stripping fragments, query strings and trailing slashes. All sitemap destinations appeared in links. The only additional destination was the award page, which linked to the terms. The [pre-send guide](https://www.touraudit.com/insights/how-to-review-a-travel-itinerary-before-sending) had nine distinct linking sitemap pages and [common problems](https://www.touraudit.com/insights/10-common-itinerary-problems) had six. Both link to each other. This is consistent with [PR #24](https://github.com/TripAudit/tripaudit-website/pull/24). Counts include navigation and are not Search Console link counts.
+- Mobile sample used public response HTML and the production CSS in local Chromium without site scripts or external assets at 320 and 390 px by 844 px. No horizontal document overflow in 18 checks. Tested /, /how-it-works, /what-touraudit-reviews, /why-touraudit, /faq, /insights, both leading guides and [/insights/interlaken-spiez-train-connection-example](https://www.touraudit.com/insights/interlaken-spiez-train-connection-example). The worked example had two linking sitemap pages. Interactive behaviour was outside this test.
+- Search Console web performance export, 20 November–17 December 2026, contained 18 page URLs, all present in the current sitemap, including both leading guides. Performance rows demonstrate historical impressions only. The other 15 cannot be classified as unindexed. Obtain Page indexing and URL Inspection evidence for the main pages, latest guide and worked example if available.
+
+### Provider rules and verification limits
+
+| Search agent | Published rule on www | Provider reference |
+|---|---|---|
+| OAI-SearchBot | Allowed by wildcard | [OpenAI](https://developers.openai.com/api/docs/bots) |
+| Googlebot | Allowed by wildcard | [Google](https://developers.google.com/search/docs/crawling-indexing/googlebot) |
+| Bingbot | Allowed by wildcard | [Microsoft](https://blogs.bing.com/webmaster/2010/6/Bing-crawler-bingbot-on-the-horizon/) |
+| PerplexityBot | Allowed by wildcard | [Perplexity](https://docs.perplexity.ai/docs/resources/perplexity-crawlers) |
+| Claude-SearchBot | Allowed by wildcard | [Anthropic](https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler) |
+
+No redundant per-agent allow entries recommended. The wildcard also provides no separate training exclusion. Treat training preferences as an independent owner decision. This check applies only to www, not the application host. No agent impersonation was used.
+
+Source at [27ce28f](https://github.com/TripAudit/tripaudit-website/tree/27ce28f762da7ae6c08b4ae52ea3f96e4142fcd4/TripAudit-Vercel-Website) matches observed robots and sitemap behaviour. next.config.ts redirects /index.html to / and shows no llms rewrite. The sitemap uses article publication dates for lastModified. Review whether substantial later edits warrant a separate modified date. GitHub reports [Vercel success](https://vercel.com/orange-clues/tripaudit-website/DKrey3LeSaBpjfDJAwrQrdZKQN7T) for that main commit. The connected Vercel inventory did not expose the website project. Exact production alias SHA, edge filtering and verified crawler requests remain **unverified**. Reconcile the domain with deployment metadata and review provider-verified request logs when available. Do not change firewall policy based on missing evidence.
+
+**Next:** AI-02 baseline before changes. Carry the time-sensitive award discrepancy separately to the website owner. Keep technical fixes in subsequent implementation PRs.
 
 ## AI-02 · Baseline and repeatable questions
 
@@ -124,3 +164,4 @@ Done when the day-90 review compares results with the baseline and records follo
 | Date | Owner | Scope | Evidence and decision | Next action |
 |---|---|---|---|---|
 | 19 Dec 2026 | Programme planning | AI-01–09 | Draft register prepared. No production changes. | Begin read-only AI-01 |
+| 19 Dec 2026 | Website audit | AI-01 | Read-only findings recorded above. No change deployed. | AI-02 baseline |
