@@ -17,7 +17,7 @@ Work through the tasks individually. Day ranges are planning estimates. AI-09 re
 | AI-05 | Existing guides and internal links | 15–25 | A audited · B proposed · [C live #30](https://github.com/TripAudit/tripaudit-website/pull/30) · [D live #31](https://github.com/TripAudit/tripaudit-website/pull/31) · [E live #32](https://github.com/TripAudit/tripaudit-website/pull/32) · [F live #33](https://github.com/TripAudit/tripaudit-website/pull/33) · [G checked #34](https://github.com/TripAudit/tripaudit-website/pull/34) · [H live #35](https://github.com/TripAudit/tripaudit-website/pull/35) · live · comparison 17 Jan 2027 | [Audit #28](https://github.com/TripAudit/tripaudit-website/pull/28) · [Copy #29](https://github.com/TripAudit/tripaudit-website/pull/29) |
 | AI-06 | Commercial discovery pages | 26–40 | Draft · release pending | [Analysis and candidate #37](https://github.com/TripAudit/tripaudit-website/pull/37) |
 | AI-07 | Original worked examples | 41–60 | Draft · release pending | [Worked examples #38](https://github.com/TripAudit/tripaudit-website/pull/38) |
-| AI-08 | Independent coverage | 30–90 | Pending | Published reference material |
+| AI-08 | Independent coverage | 30–90 | Research complete · outreach pending | [Register and drafts #39](https://github.com/TripAudit/tripaudit-website/pull/39) |
 | AI-09 | Measurement and reporting | 1–90 | In progress · compare 17 Jan 2027 | Baseline and change log |
 
 Update the row after each review. Use Pending, In progress, Blocked, Deferred or Complete. Log the date, owner, evidence link, decision and next action below. Distinguish a merged change from a verified production release. Keep private figures, reports, customer data and individual prompts containing personal information out of this public repository.
@@ -170,8 +170,9 @@ Done when examples are reproducible, editorially checked and linked to relevant 
 
 ## AI-08 · Independent coverage
 
-- [ ] Shortlist travel technology directories, agency publications, professional communities, associations and relevant review sites by audience fit and editorial standards.
-- [ ] Prepare factual descriptions and useful examples. Track proposed, submitted, published and declined items separately. Obtain approval before sending or submitting anything.
+- [x] Shortlist travel technology directories, agency publications, professional communities, associations and relevant review sites by audience fit and editorial standards.
+- [x] Prepare factual descriptions, examples and a register separating proposed, submitted, published and declined items.
+- [ ] Obtain approval before sending or submitting anything. Verify published items individually.
 
 Done when each opportunity has a documented disposition and any published mention has a checked URL, date and accuracy review.
 
@@ -215,3 +216,4 @@ Done when the day-90 review compares results with the baseline and records follo
 | 19 Dec 2026 | Website | AI-03, AI-04, AI-05C–F/H | [Release #36](https://github.com/TripAudit/tripaudit-website/pull/36) merged the seven implementation PRs. [Production 5789da0](https://vercel.com/orange-clues/tripaudit-website/Gs89kdTJnQ7UFBudRmdPRW3kbYRE) verified at 23:35 IST. All 33 sitemap URLs returned 200. Schema checks passed. All 19 guides matched candidate text and links, including 55 permanent guide links and 19 review actions. Both priority guides linked from the product page. Two scheduled slugs and an unknown route returned 404. | Live. AI-09 interim check 2 Jan and full comparison 17 Jan 2027. |
 | 19 Dec 2026 | Website | AI-06 | [Draft #37](https://github.com/TripAudit/tripaudit-website/pull/37) maps five needs to four existing pages and one new operator workflow. All 34 candidate routes passed locally. | Review before release. Keep the original 19 guides fixed for 17 Jan 2027 and track the new page separately if published. |
 | 19 Dec 2026 | Website | AI-07 | [Draft #38](https://github.com/TripAudit/tripaudit-website/pull/38) covers a museum deadline and a four-day Switzerland–Italy itinerary. Timing, links, schema and layouts passed independently and with #37 locally. | Both drafts pending. Keep these examples separate from the original measurement cohort. |
+| 19 Dec 2026 | Independent coverage | AI-08 | [Draft #39](https://github.com/TripAudit/tripaudit-website/pull/39) assesses nine opportunities. Three proposed, five deferred and one excluded. Three unsent drafts use live pages. | No external activity or verified placements from this work. Approval pending. #37 and #38 remain unreleased. |
