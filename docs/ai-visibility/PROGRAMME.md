@@ -16,7 +16,7 @@ Work through the tasks individually. Day ranges are planning estimates. AI-09 re
 | AI-04 | Product facts and structured data | 8–14 | Live · verified 19 Dec 2026 | [PR #27](https://github.com/TripAudit/tripaudit-website/pull/27) |
 | AI-05 | Existing guides and internal links | 15–25 | A audited · B proposed · [C live #30](https://github.com/TripAudit/tripaudit-website/pull/30) · [D live #31](https://github.com/TripAudit/tripaudit-website/pull/31) · [E live #32](https://github.com/TripAudit/tripaudit-website/pull/32) · [F live #33](https://github.com/TripAudit/tripaudit-website/pull/33) · [G checked #34](https://github.com/TripAudit/tripaudit-website/pull/34) · [H live #35](https://github.com/TripAudit/tripaudit-website/pull/35) · live · comparison 17 Jan 2027 | [Audit #28](https://github.com/TripAudit/tripaudit-website/pull/28) · [Copy #29](https://github.com/TripAudit/tripaudit-website/pull/29) |
 | AI-06 | Commercial discovery pages | 26–40 | Draft · release pending | [Analysis and candidate #37](https://github.com/TripAudit/tripaudit-website/pull/37) |
-| AI-07 | Original worked examples | 41–60 | Pending | Verified examples |
+| AI-07 | Original worked examples | 41–60 | Draft · release pending | [Worked examples #38](https://github.com/TripAudit/tripaudit-website/pull/38) |
 | AI-08 | Independent coverage | 30–90 | Pending | Published reference material |
 | AI-09 | Measurement and reporting | 1–90 | In progress · compare 17 Jan 2027 | Baseline and change log |
 
@@ -160,8 +160,10 @@ Done when each intent has a preferred URL or documented deferral. Validate uniqu
 
 ## AI-07 · Original evidence
 
-- [ ] Start with a synthetic arrival-day conflict and a multi-day Switzerland–Italy itinerary. Extend existing train connection material where relevant.
-- [ ] Show itinerary text, operational concern, evidence, consultant decision and revised plan. Separate confirmed contradictions from facts requiring supplier checks.
+- [x] Start with a synthetic arrival-day conflict and a multi-day Switzerland–Italy itinerary. Extend existing train connection material where relevant.
+- [x] Show itinerary text, operational concern, evidence, consultant decision and revised plan. Separate confirmed contradictions from facts requiring supplier checks.
+No performance comparison was run in #38. Both cases are illustrative.
+
 - [ ] For manual versus AI comparisons, publish the method, sample size, missed findings and limitations. Use only verified counts. Exclude private customer submissions.
 
 Done when examples are reproducible, editorially checked and linked to relevant guides.
@@ -212,3 +214,4 @@ Done when the day-90 review compares results with the baseline and records follo
 | 19 Dec 2026 | Product link and release readiness | AI-05H | [Draft #35](https://github.com/TripAudit/tripaudit-website/pull/35) closes the #34 gap in the candidate. Both product links passed keyboard navigation at three widths. Standalone and combined builds passed, including all 33 routes. | Hold all seven implementation PRs. After release, verify production and record the actual 28-day comparison date. |
 | 19 Dec 2026 | Website | AI-03, AI-04, AI-05C–F/H | [Release #36](https://github.com/TripAudit/tripaudit-website/pull/36) merged the seven implementation PRs. [Production 5789da0](https://vercel.com/orange-clues/tripaudit-website/Gs89kdTJnQ7UFBudRmdPRW3kbYRE) verified at 23:35 IST. All 33 sitemap URLs returned 200. Schema checks passed. All 19 guides matched candidate text and links, including 55 permanent guide links and 19 review actions. Both priority guides linked from the product page. Two scheduled slugs and an unknown route returned 404. | Live. AI-09 interim check 2 Jan and full comparison 17 Jan 2027. |
 | 19 Dec 2026 | Website | AI-06 | [Draft #37](https://github.com/TripAudit/tripaudit-website/pull/37) maps five needs to four existing pages and one new operator workflow. All 34 candidate routes passed locally. | Review before release. Keep the original 19 guides fixed for 17 Jan 2027 and track the new page separately if published. |
+| 19 Dec 2026 | Website | AI-07 | [Draft #38](https://github.com/TripAudit/tripaudit-website/pull/38) covers a museum deadline and a four-day Switzerland–Italy itinerary. Timing, links, schema and layouts passed independently and with #37 locally. | Both drafts pending. Keep these examples separate from the original measurement cohort. |
