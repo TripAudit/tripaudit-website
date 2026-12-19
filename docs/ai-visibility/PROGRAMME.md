@@ -14,7 +14,7 @@ Work through the tasks individually. Day ranges are planning estimates. AI-09 re
 | AI-02 | PRENCH and analytics baseline | 1–3 | Complete · Gemini | [Baseline record](#baseline02) |
 | AI-03 | Crawler access and discovery files | 4–7 | Implemented · release pending | [PR #26](https://github.com/TripAudit/tripaudit-website/pull/26) |
 | AI-04 | Product facts and structured data | 8–14 | Implemented · release pending | [PR #27](https://github.com/TripAudit/tripaudit-website/pull/27) |
-| AI-05 | Existing guides and internal links | 15–25 | Pending | Check PR #24 first |
+| AI-05 | Existing guides and internal links | 15–25 | A audited · B–G pending | [Audit #28](https://github.com/TripAudit/tripaudit-website/pull/28) |
 | AI-06 | Commercial discovery pages | 26–40 | Pending | Content gap analysis |
 | AI-07 | Original worked examples | 41–60 | Pending | Verified examples |
 | AI-08 | Independent coverage | 30–90 | Pending | Published reference material |
@@ -144,7 +144,7 @@ Local production build, TypeScript, ESLint and [Vercel build](https://vercel.com
 
 ## AI-05 · Existing guides and internal links
 
-- [ ] Review [PR #24](https://github.com/TripAudit/tripaudit-website/pull/24) before proposing more links. Verify links from related articles and the product page to [common itinerary problems](https://www.touraudit.com/insights/10-common-itinerary-problems) and [pre-send review](https://www.touraudit.com/insights/how-to-review-a-travel-itinerary-before-sending).
+- [x] Review [PR #24](https://github.com/TripAudit/tripaudit-website/pull/24) before proposing more links. Verify links from related articles and the product page to [common itinerary problems](https://www.touraudit.com/insights/10-common-itinerary-problems) and [pre-send review](https://www.touraudit.com/insights/how-to-review-a-travel-itinerary-before-sending).
 - [ ] Check search intent, titles, descriptions, opening answers, mobile readability and relevant review links. Give each guide an operational example and a clear next step.
 
 Done when links resolve, the two guides answer distinct questions and a 28-day comparison date is logged.
@@ -196,3 +196,4 @@ Done when the day-90 review compares results with the baseline and records follo
 | 19 Dec 2026 | Programme review | AI-02 | Gemini v1 observation recorded privately. Remaining providers untested. | AI-03 discovery files |
 | 19 Dec 2026 | Website | AI-03 | PR #26 implemented and locally checked. | Protected preview and production verification pending |
 | 19 Dec 2026 | Website | AI-04 | [PR #27](https://github.com/TripAudit/tripaudit-website/pull/27) locally verified and Vercel build passed. | Hosted checks and release pending |
+| 19 Dec 2026 | Editorial audit | AI-05A | [PR #28](https://github.com/TripAudit/tripaudit-website/pull/28) reviewed 19 published guides. No website edits. | Review findings before AI-05B. |
