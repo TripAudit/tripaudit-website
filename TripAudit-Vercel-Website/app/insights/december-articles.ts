@@ -46,7 +46,11 @@ export const decemberArticles: Record<string, Article> = {
         }
       }
     ],
-    "cta": "Have a draft itinerary? Review it for gaps in the plan before you commit to bookings."
+    cta: {
+      heading: "Still deciding what to book?",
+      text: "Try the free TourAudit pilot with your draft dates, route and fixed activities. Leave out personal details and mark any hotels you haven’t chosen yet. Usage limits apply.",
+      label: "Review my draft trip",
+    }
   },
   "what-a-travel-itinerary-review-checks": {
     "title": "What Does a Travel Itinerary Review Check?",
@@ -96,7 +100,11 @@ export const decemberArticles: Record<string, Article> = {
         }
       }
     ],
-    "cta": "Use TourAudit to check your itinerary for potential timing, connection and information gaps."
+    cta: {
+      heading: "What would a review find in your itinerary?",
+      text: "Paste an itinerary with personal details removed. TourAudit can flag missing information and timing conflicts. You decide which findings need action.",
+      label: "Try an itinerary review",
+    }
   },
   "check-hotel-nights-multi-city-itinerary": {
     "title": "How to Check Hotel Nights in a Multi-City Itinerary",
@@ -138,7 +146,11 @@ export const decemberArticles: Record<string, Article> = {
         }
       }
     ],
-    "cta": "Once you’ve checked hotel confirmations, review the full itinerary for gaps between stays and onward travel."
+    cta: {
+      heading: "Can you account for every night?",
+      text: "Include hotel check-in and checkout dates as well as overnight trains or flights. Compare any gaps the review flags with the actual reservations.",
+      label: "Check overnight stays",
+    }
   },
   "travel-itinerary-meeting-points": {
     "title": "What Should a Travel Itinerary Say About Meeting Points?",
@@ -185,7 +197,11 @@ export const decemberArticles: Record<string, Article> = {
         }
       }
     ],
-    "cta": "Review your itinerary for unclear pickup details before sending it to travellers."
+    cta: {
+      heading: "Will travellers know where to meet?",
+      text: "Paste the pickup instructions, reporting times and tour start times. Replace personal phone numbers with placeholders and confirm the final directions with the operator.",
+      label: "Review pickup details",
+    }
   },
   "hotel-rooming-mismatch-example": {
     "title": "Worked Itinerary Review: When a Hotel and Rooming Plan Don’t Match",

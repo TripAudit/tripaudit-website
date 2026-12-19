@@ -2,10 +2,15 @@ import { scheduledArticles } from "./scheduled-articles";
 import { decemberArticles } from "./december-articles";
 
 export type ArticleSection = { heading: string; paragraphs?: string[]; bullets?: string[]; link?: { href: string; label: string } };
-export type Article = { title: string; seoTitle: string; description: string; category: string; readTime: string; publishDate?: string; intro: string[]; sections: ArticleSection[]; related?: { href: string; label: string }[]; cta?: string };
+export type Article = { title: string; seoTitle: string; description: string; category: string; readTime: string; publishDate?: string; intro: string[]; sections: ArticleSection[]; related?: { href: string; label: string }[]; cta?: string | { heading: string; text: string; label: string } };
 
 export const articles: Record<string, Article> = {
   "interlaken-spiez-train-connection-example": {
+    cta: {
+      heading: "Can your clients make the train?",
+      text: "Paste the pickup time, departure station and train time with the rest of the itinerary. TourAudit can flag tight connections for you to check with the operator.",
+      label: "Check transfer timing",
+    },
     title: "Worked Itinerary Review: A Tight Train Connection at Spiez",
     seoTitle: "Interlaken to Spiez Train Connection: Worked Itinerary Review | TourAudit",
     description: "See how a travel consultant checks a 14:00 Interlaken pickup against a 14:10 train from Spiez and what to confirm before changing the itinerary.",
@@ -40,6 +45,11 @@ export const articles: Record<string, Article> = {
     ],
   },
   "how-to-review-a-travel-itinerary-before-sending": {
+    cta: {
+      heading: "Is this itinerary ready for your client?",
+      text: "Paste the version you plan to send. Look for conflicting dates, gaps between services and details the client still needs from you.",
+      label: "Review my proposal",
+    },
     title: "How to Review a Travel Itinerary Before Sending It to a Client",
     seoTitle: "How to Review a Travel Itinerary Before Sending It | TourAudit",
     description: "A practical pre-send itinerary review process for travel consultants covering trip flow, timings, hotels, transfers, traveller needs and client expectations.",
@@ -61,6 +71,11 @@ export const articles: Record<string, Article> = {
     ]
   },
   "10-common-itinerary-problems": {
+    cta: {
+      heading: "Which mistakes might you have missed?",
+      text: "Run your itinerary through TourAudit after your own checks. A missing night or an unclear transfer is easier to fix before the client receives the proposal.",
+      label: "Check my itinerary",
+    },
     title: "10 Common Itinerary Problems Travel Consultants Should Check",
     seoTitle: "10 Common Travel Itinerary Problems to Check | TourAudit",
     description: "Check these 10 common itinerary problems before sending a proposal, from night-count mismatches and poor routing to hotel location and unrealistic first days.",
@@ -83,6 +98,11 @@ export const articles: Record<string, Article> = {
     ]
   },
   "why-correct-itineraries-can-be-impractical": {
+    cta: {
+      heading: "Would this day feel rushed?",
+      text: "Include the walking, transfers and fixed start times in your itinerary. Use the review to decide where your clients might need a break.",
+      label: "Review the daily pace",
+    },
     title: "Why a Correct Itinerary Can Still Be Impractical",
     seoTitle: "Why a Correct Travel Itinerary Can Be Impractical | TourAudit",
     description: "A travel itinerary can be technically accurate but operationally weak. Learn how pace, transfers, walking, timing and expectations affect real trip quality.",

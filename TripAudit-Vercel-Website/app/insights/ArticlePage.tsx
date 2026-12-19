@@ -18,6 +18,12 @@ export default function ArticlePage({ article }: { article: Article }) {
     .sort(([, a], [, b]) => new Date(b.publishDate ?? 0).getTime() - new Date(a.publishDate ?? 0).getTime())
     .slice(0, 3);
 
+  const action = typeof article.cta === "object" ? article.cta : {
+    heading: "Ready to review your itinerary?",
+    text: article.cta ?? "Paste your itinerary without personal details to check for gaps and timing conflicts.",
+    label: "Review my itinerary",
+  };
+
   return <main className="article-page">
     <SiteHeader />
     <article>
@@ -55,10 +61,10 @@ export default function ArticlePage({ article }: { article: Article }) {
           </div>
         </section>
         <aside className="article-cta">
-          <p className="eyebrow">Review before you send</p>
-          <h2>Add a structured second check to your workflow.</h2>
-          <p>{article.cta ?? "TourAudit helps surface potential gaps, conflicts and practical concerns while destination knowledge, live verification and professional judgment stay with you."}</p>
-          <a className="button" href="https://app.touraudit.com/">Review an itinerary with TourAudit <span aria-hidden="true">→</span></a>
+          <p className="eyebrow">TourAudit itinerary review</p>
+          <h2>{action.heading}</h2>
+          <p>{action.text}</p>
+          <a className="button" href="https://app.touraudit.com/">{action.label} <span aria-hidden="true">→</span></a>
         </aside>
       </div>
     </article>

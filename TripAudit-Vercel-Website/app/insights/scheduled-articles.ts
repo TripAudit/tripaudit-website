@@ -2,6 +2,11 @@ import type { Article } from "./article-data";
 
 export const scheduledArticles: Record<string, Article> = {
   "review-arrival-departure-days": {
+    cta: {
+      heading: "How much time is left after landing?",
+      text: "Paste your arrival and departure days with flight times, hotel transfers and fixed activities. Look for plans that leave little room for delays.",
+      label: "Check airport timings",
+    },
     title: "How to Review Arrival and Departure Days in a Travel Itinerary",
     seoTitle: "How to Review Arrival and Departure Days | TourAudit",
     description: "A practical checklist for reviewing airport timings, transfers, check-in, usable time and departure-day risk in a travel itinerary.",
@@ -27,6 +32,11 @@ export const scheduledArticles: Record<string, Article> = {
     ]
   },
   "hotel-location-checks": {
+    cta: {
+      heading: "Does the hotel fit the daily plan?",
+      text: "Include the hotel area, pickup points and excursion times in the itinerary. Use the findings to decide which journeys to check on a map.",
+      label: "Check hotel logistics",
+    },
     title: "Hotel Location Checks Travel Consultants Should Make",
     seoTitle: "Hotel Location Checks for Travel Itineraries | TourAudit",
     description: "Review hotel location for access, daily travel time, luggage, neighbourhood fit and the activities promised in the itinerary.",
@@ -52,6 +62,11 @@ export const scheduledArticles: Record<string, Article> = {
     ]
   },
   "multi-city-routing-night-allocation": {
+    cta: {
+      heading: "How much time will you have in each city?",
+      text: "Paste the stops in travel order with arrival and departure times. Look for backtracking and short stays that leave little time for the main attraction.",
+      label: "Review my route",
+    },
     title: "How to Review a Multi-City Itinerary for Routing and Night Allocation",
     seoTitle: "Review Multi-City Routing and Night Allocation | TourAudit",
     description: "Check destination order, travel sectors, usable nights and departure logistics in a multi-city travel itinerary.",
@@ -77,6 +92,11 @@ export const scheduledArticles: Record<string, Article> = {
     ]
   },
   "family-itinerary-review": {
+    cta: {
+      heading: "Will the plan work for the whole family?",
+      text: "Include children’s ages at travel, bedding needs and transfer times. Leave out names and booking references. Check any room or activity restrictions with the supplier.",
+      label: "Review my family trip",
+    },
     title: "Family Itinerary Review: Ages, Rooms, Transfers and Daily Pace",
     seoTitle: "Family Travel Itinerary Review Checklist | TourAudit",
     description: "A consultant checklist for reviewing child ages, room configuration, transfers, activities, meals and daily pace in family itineraries.",
@@ -102,6 +122,11 @@ export const scheduledArticles: Record<string, Article> = {
     ]
   },
   "private-vs-shared-services": {
+    cta: {
+      heading: "What does the transfer actually include?",
+      text: "Paste the service descriptions and pickup instructions. Look for places where a traveller could mistake a shared ride for a private transfer or expect a guide with the vehicle.",
+      label: "Review my transfers",
+    },
     title: "Private vs Shared Travel Services: What an Itinerary Must Explain",
     seoTitle: "Private vs Shared Travel Services in Itineraries | TourAudit",
     description: "Clarify pickup, waiting, routing, guide, vehicle and timing expectations when an itinerary includes private or shared travel services.",
@@ -127,6 +152,11 @@ export const scheduledArticles: Record<string, Article> = {
     ]
   },
   "missing-itinerary-information": {
+    cta: {
+      heading: "What do you still need to confirm?",
+      text: "Paste a copy of the itinerary with personal details removed. Use any gaps TourAudit flags to prepare questions for the client or supplier.",
+      label: "Check for missing details",
+    },
     title: "Missing Itinerary Information to Confirm Before Sending or Booking",
     seoTitle: "Missing Travel Itinerary Information Checklist | TourAudit",
     description: "Identify missing traveller, hotel, transport, activity and inclusion details that should be confirmed before an itinerary is sent or booked.",
@@ -153,6 +183,11 @@ export const scheduledArticles: Record<string, Article> = {
     ]
   },
 "train-connections-beyond-timetable": {
+  cta: {
+    heading: "Is there enough time to change trains?",
+    text: "Include both station names, the train times and any transfer between stations. Review the connection before you commit to the next booking.",
+    label: "Review my rail itinerary",
+  },
   "title": "A Train Connection Needs More Than a Timetable Check",
   "seoTitle": "How to Review Train Connections in an Itinerary | TourAudit",
   "description": "Review station changes, luggage, arrival margins and the next commitment when checking a train connection in a client itinerary.",
@@ -213,6 +248,11 @@ export const scheduledArticles: Record<string, Article> = {
   ]
 },
 "driver-hours-private-tour-itinerary": {
+  cta: {
+    heading: "Does the last drop-off fit the booked hours?",
+    text: "Add the confirmed vehicle hours and final drop-off time to your itinerary. If the plan runs over, ask the supplier about availability and charges.",
+    label: "Check vehicle hours",
+  },
   "title": "A Private Vehicle Is Not Available Without Limits",
   "seoTitle": "Review Driver Hours and Vehicle Use in Private Tours | TourAudit",
   "description": "Check vehicle service windows, waiting time, overtime and transfer assumptions before sending a private-tour itinerary.",
@@ -273,6 +313,11 @@ export const scheduledArticles: Record<string, Article> = {
   ]
 },
 "timed-tickets-flexibility-itinerary": {
+  cta: {
+    heading: "Can you reach the next timed entry?",
+    text: "Paste the day’s visits with reporting times, meal breaks and transfers. Use the review to decide which booking to move if the schedule is too tight.",
+    label: "Review my schedule",
+  },
   "title": "When Timed Tickets Make a Sightseeing Day Too Fragile",
   "seoTitle": "Plan Timed Tickets Without Overloading the Day | TourAudit",
   "description": "Review the dependencies between timed entries, guided tours, meals and transfers before committing clients to a fixed sightseeing schedule.",
@@ -332,6 +377,11 @@ export const scheduledArticles: Record<string, Article> = {
   ]
 },
 "itinerary-handover-supplier-confirmations": {
+  cta: {
+    heading: "Does the itinerary reflect the latest changes?",
+    text: "Paste the revised client itinerary without booking references. Look for conflicting hotel names, dates or pickups, then compare them with the supplier confirmations yourself.",
+    label: "Review my changes",
+  },
   "title": "The Final Itinerary Should Agree With the Supplier Confirmations",
   "seoTitle": "Check Itinerary and Supplier Confirmation Consistency | TourAudit",
   "description": "A practical final handover check for hotel nights, room arrangements, transfers, sightseeing inclusions and unresolved changes.",
@@ -391,6 +441,11 @@ export const scheduledArticles: Record<string, Article> = {
   ]
 },
 "prioritise-itinerary-review-findings": {
+  cta: {
+    heading: "Which issue could disrupt the trip?",
+    text: "Review the itinerary and start with findings that could leave a traveller without a room, transfer or connection. Check uncertain details with the supplier before editing the plan.",
+    label: "Review my itinerary",
+  },
   "title": "Which Itinerary Findings Should You Fix First?",
   "seoTitle": "How to Prioritise Itinerary Review Findings | TourAudit",
   "description": "Separate operational problems, questions to verify and optional improvements so an itinerary review leads to useful decisions.",
