@@ -1,3 +1,5 @@
+import JsonLd from "./components/JsonLd";
+import { applicationId, organizationId, overview, pilot, priceUSD, professional, activation, site } from "./product";
 import Image from "next/image";
 import Link from "next/link";
 import SiteFooter from "./components/SiteFooter";
@@ -9,6 +11,24 @@ const Arrow = () => <span aria-hidden="true">→</span>;
 export default function Home() {
   return (
     <main>
+      <JsonLd data={{
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "@id": applicationId,
+        name: "TourAudit",
+        url: "https://app.touraudit.com/",
+        mainEntityOfPage: site + "/",
+        description: overview,
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "Web browser",
+        publisher: { "@id": organizationId },
+        offers: [
+          { "@type": "Offer", name: "Free pilot", price: 0, priceCurrency: "USD",
+            description: pilot, url: "https://app.touraudit.com/" },
+          { "@type": "Offer", name: "TourAudit Professional", price: priceUSD, priceCurrency: "USD",
+            description: professional, url: "https://app.touraudit.com/subscription" },
+        ],
+      }} />
       <SiteHeader />
       <VoucherAnnouncement />
 
@@ -16,7 +36,7 @@ export default function Home() {
         <div className="hero-copy">
           <p className="eyebrow">Itinerary quality control for travel professionals</p>
           <h1>Catch itinerary problems <em>before your client does.</em></h1>
-          <p className="lead">TourAudit helps travel consultants review an itinerary before it reaches the client. It highlights possible gaps, timing conflicts, missing information and practical concerns that deserve a closer look.</p>
+          <p className="lead">{overview}</p>
           <div className="hero-actions"><a className="button" href="https://app.touraudit.com">Review an itinerary <Arrow /></a><a className="text-link" href="/how-it-works">See how it works ↓</a></div>
           <p className="microcopy"><span>✓</span> Built for professional judgment &nbsp; <span>✓</span> Your itinerary stays under your control</p>
         </div>
@@ -45,9 +65,9 @@ export default function Home() {
           <h2 id="professional-heading">Need to review itineraries regularly?</h2>
         </div>
         <div>
-          <p className="section-lead">50 itinerary reviews for US$5, valid for 30 days from manual activation.</p>
-          <p>Sign in with Google to request your plan. We send a payment link manually and activate your allowance after verifying payment. Unused credits expire after 30 days.</p>
-          <p>Payment and renewal are manual. There are no automatic charges. The free pilot remains available without Google sign-in.</p>
+          <p className="section-lead">{professional}</p>
+          <p>{activation} Unused reviews expire at the end of the 30 days.</p>
+          <p>There are no automatic charges. {pilot}</p>
           <p><a className="button" href="https://app.touraudit.com/subscription">View Professional plan <Arrow /></a></p>
           <p><Link className="text-link" href="/subscription-refund-policy">Subscription and refund policy <Arrow /></Link></p>
         </div>
