@@ -1,3 +1,5 @@
+import JsonLd from "../components/JsonLd";
+import { websiteId, applicationId, pilot, professional, activation } from "../product";
 import type { Metadata } from "next";
 import Link from "next/link";
 import ContentPage from "../components/ContentPage";
@@ -18,7 +20,7 @@ const reviewAreas = [
   "Flight, railway and ground-transfer connections",
   "Sightseeing timings and travel allowances",
   "Hotel dates, overnight stays and itinerary consistency",
-  "Vehicle service duration and availability",
+  "Vehicle hours and pickup times listed in the itinerary",
   "Missing or unclear inclusions and exclusions",
   "Pickup locations, meeting points and guide arrangements",
   "Activities that may not fit the available time",
@@ -32,13 +34,13 @@ export default function WhyTourAuditPage() {
     name: "Why Use TourAudit When You Already Have ChatGPT?",
     url: "https://www.touraudit.com/why-touraudit",
     description: "A practical comparison of TourAudit and general AI tools for travel itinerary review.",
-    isPartOf: { "@id": "https://www.touraudit.com/#website" },
-    about: { "@id": "https://www.touraudit.com/#organization" },
+    isPartOf: { "@id": websiteId },
+    about: { "@id": applicationId },
   };
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }} />
+      <JsonLd data={structuredData} />
       <ContentPage
         eyebrow="Why TourAudit?"
         title="Why use TourAudit when you already have ChatGPT?"
@@ -103,8 +105,8 @@ export default function WhyTourAuditPage() {
 
         <section>
           <h2>10. How much does TourAudit cost?</h2>
-          <p>TourAudit currently offers a free pilot for travel professionals.</p>
-          <p>A professional subscription is planned at US$5 per month for up to 50 itinerary reviews. The proposed plan is intended for independent consultants and small agencies. Subscription availability and final terms will be announced when the paid service launches.</p>
+          <p>{pilot}</p>
+          <p>{professional} {activation} <Link href="/subscription-refund-policy">Read the subscription and refund policy</Link>.</p>
         </section>
 
         <aside className="principle">

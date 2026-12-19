@@ -1,3 +1,5 @@
+import JsonLd from "../components/JsonLd";
+import { activation, pilot, professional, scope } from "../product";
 import type { Metadata } from "next";
 import Link from "next/link";
 import ContentPage from "../components/ContentPage";
@@ -24,7 +26,8 @@ const questions = [
   ["Can a finding be incorrect or not relevant?", "Yes. The itinerary may leave out an arrangement already known to the consultant, or TourAudit may interpret the wording differently from what was intended. Assess every finding before acting on it."],
   ["Does TourAudit make bookings or change the itinerary?", "No. TourAudit reviews the supplied text. It does not book services, confirm availability or automatically change the consultant’s itinerary."],
   ["Can TourAudit review family, group and multi-city trips?", "It can review the information supplied for different trip types, including family and multi-city itineraries. The quality of the review depends on whether relevant traveller, rooming, transport and service details are included."],
-  ["Is TourAudit free?", "TourAudit is currently available as a controlled public pilot. Access and pilot conditions may change as the service develops."],
+  ["Does TourAudit verify quoted prices or check agency policies?", scope],
+  ["Is TourAudit free?", [pilot, professional, activation].join(" ")],
   ["How can I report an unhelpful finding?", "Use the feedback option shown after an eligible review, or contact the TourAudit team without sending confidential traveller information."],
 ];
 
@@ -40,7 +43,7 @@ export default function FaqPage() {
   };
 
   return <>
-    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqStructuredData) }} />
+    <JsonLd data={faqStructuredData} />
     <ContentPage eyebrow="Frequently asked questions" title="Clear answers about TourAudit." introduction="Find out what to submit, what the review can identify and which decisions remain with the travel professional.">
       <div className="faq-list">{questions.map(([question, answer]) => <section key={question}><h2>{question}</h2><p>{answer}</p></section>)}</div>
       <aside className="principle"><h2>How is TourAudit different from ChatGPT or Gemini?</h2><p>General AI tools can review an itinerary when given suitable instructions. TourAudit brings travel-operational checks into a repeatable workflow designed for consultants. <Link className="text-link" href="/why-touraudit">Read the full comparison →</Link></p></aside>

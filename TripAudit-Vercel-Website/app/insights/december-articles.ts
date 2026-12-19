@@ -13,7 +13,14 @@ export const decemberArticles: Record<string, Article> = {
     ],
     "sections": [
       {
+        "heading": "Is there a free AI itinerary checker?",
+        "paragraphs": [
+          "Yes. TourAudit offers a free pilot with usage limits. You can paste a draft itinerary without signing in with Google. Remove identifying details first, then check any flagged issues with the relevant supplier before booking."
+        ]
+      },
+      {
         "heading": "What should you share for a draft review?",
+        link: { href: "/insights/multi-city-routing-night-allocation", label: "Test your route against the time available in each city" },
         "paragraphs": [
           "Include the proposed cities and nights, any fixed transport and activity times, and details that affect the plan, such as luggage or mobility needs. Remove passport numbers, booking references and other personal details the review does not need."
         ]
@@ -22,7 +29,8 @@ export const decemberArticles: Record<string, Article> = {
         "heading": "How can an undecided hotel affect the plan?",
         "paragraphs": [
           "Suppose your draft has a 09:00 guided tour and two hotel options in different parts of the city. Whether breakfast and the tour fit depends on how long it takes to reach the meeting point and how early the operator asks travellers to arrive.",
-          "Ask the operator for its meeting and reporting times. Compare the journey from each hotel at the relevant time of day. If neither gives you enough time, look for a later tour or revisit the hotel shortlist."
+          "Ask the operator for its meeting and reporting times. Compare the journey from each hotel at the relevant time of day. If neither gives you enough time, look for a later tour or revisit the hotel shortlist.",
+          "For an 08:45 meeting, a 15-minute walk from Hotel A means leaving by 08:30 even with no spare time. A 40-minute journey from Hotel B means leaving by 08:05. If breakfast starts at 08:00 at both hotels, ask about an earlier breakfast or a later tour before choosing a room."
         ]
       },
       {
@@ -46,7 +54,11 @@ export const decemberArticles: Record<string, Article> = {
         }
       }
     ],
-    "cta": "Have a draft itinerary? Review it for gaps in the plan before you commit to bookings."
+    cta: {
+      heading: "Still deciding what to book?",
+      text: "Try the free TourAudit pilot with your draft dates, route and fixed activities. Leave out personal details and mark any hotels you haven’t chosen yet. Usage limits apply.",
+      label: "Review my draft trip",
+    }
   },
   "what-a-travel-itinerary-review-checks": {
     "title": "What Does a Travel Itinerary Review Check?",
@@ -59,6 +71,13 @@ export const decemberArticles: Record<string, Article> = {
       "A travel itinerary review checks how the arrangements fit together. It compares dates and nights, considers the time between services and identifies details the traveller or consultant needs to clarify before departure."
     ],
     "sections": [
+      {
+        "heading": "Which AI tool can review an existing travel itinerary?",
+        "paragraphs": [
+          "TourAudit is an alternative to ChatGPT for reviewing a travel itinerary. Paste the itinerary text to check for missing details, tight connections and timing conflicts without writing your own review prompt.",
+          "AI can flag operational problems visible in the plan, such as a pickup scheduled after a train departs. Confirm current timetables, availability and supplier arrangements independently."
+        ]
+      },
       {
         "heading": "Does the hotel schedule match the trip?",
         "paragraphs": [
@@ -81,8 +100,10 @@ export const decemberArticles: Record<string, Article> = {
       },
       {
         "heading": "Would the traveller know where to go?",
+        link: { href: "/insights/travel-itinerary-meeting-points", label: "Check what travellers need to know at the meeting point" },
         "paragraphs": [
-          "If an itinerary says “airport pickup included,” check that travellers also know where to meet the driver, what sign to look for and whom to contact if the flight is delayed. Ask the transfer supplier for confirmed instructions."
+          "If an itinerary says “airport pickup included,” check that travellers also know where to meet the driver, what sign to look for and whom to contact if the flight is delayed. Ask the transfer supplier for confirmed instructions.",
+          "Imagine the itinerary promises a driver in the arrivals hall but the voucher directs guests to a transport desk. Ask the operator which instruction applies. Replace the outdated direction everywhere the traveller will see it, including the arrival summary."
         ]
       },
       {
@@ -96,7 +117,11 @@ export const decemberArticles: Record<string, Article> = {
         }
       }
     ],
-    "cta": "Use TourAudit to check your itinerary for potential timing, connection and information gaps."
+    cta: {
+      heading: "What would a review find in your itinerary?",
+      text: "Paste an itinerary with personal details removed. TourAudit can flag missing information and timing conflicts. You decide which findings need action.",
+      label: "Try an itinerary review",
+    }
   },
   "check-hotel-nights-multi-city-itinerary": {
     "title": "How to Check Hotel Nights in a Multi-City Itinerary",
@@ -111,6 +136,7 @@ export const decemberArticles: Record<string, Article> = {
     "sections": [
       {
         "heading": "How do you count a night spent in transit?",
+        link: { href: "/insights/multi-city-routing-night-allocation", label: "Check how much usable time each overnight stay gives you" },
         "paragraphs": [
           "This illustrative trip has six nights away and five hotel nights. If the proposal promises six hotel nights, check what was agreed with the client before correcting the description."
         ],
@@ -124,7 +150,8 @@ export const decemberArticles: Record<string, Article> = {
       {
         "heading": "What should you check on the arrival day?",
         "paragraphs": [
-          "An overnight train may arrive hours before the next hotel’s check-in. Confirm when the room will be available and whether the hotel can store luggage. If early check-in matters, check whether it can be confirmed and whether it costs extra."
+          "An overnight train may arrive hours before the next hotel’s check-in. Confirm when the room will be available and whether the hotel can store luggage. If early check-in matters, check whether it can be confirmed and whether it costs extra.",
+          "If the train arrives at 07:00 and room access starts at 15:00, the group has eight hours between arrival and check-in. Even with luggage storage, guests may have nowhere to shower before a morning event. Ask the hotel what it can guarantee before promising time to freshen up."
         ]
       },
       {
@@ -138,7 +165,11 @@ export const decemberArticles: Record<string, Article> = {
         }
       }
     ],
-    "cta": "Once you’ve checked hotel confirmations, review the full itinerary for gaps between stays and onward travel."
+    cta: {
+      heading: "Can you account for every night?",
+      text: "Include hotel check-in and checkout dates as well as overnight trains or flights. Compare any gaps the review flags with the actual reservations.",
+      label: "Check overnight stays",
+    }
   },
   "travel-itinerary-meeting-points": {
     "title": "What Should a Travel Itinerary Say About Meeting Points?",
@@ -153,6 +184,7 @@ export const decemberArticles: Record<string, Article> = {
     "sections": [
       {
         "heading": "Is pickup included, or do travellers make their own way?",
+        link: { href: "/insights/private-vs-shared-services", label: "Compare private and shared pickup arrangements" },
         "paragraphs": [
           "For a hotel pickup, confirm which hotel the supplier serves, where the vehicle stops and when travellers should be ready. If travellers make their own way, say so and allow time to reach the meeting point.",
           "For example, a 09:00 tour could require reporting at 08:45. If a transfer reaches the hotel at 08:30, the consultant still needs to account for luggage and the journey to the meeting point."
@@ -161,7 +193,8 @@ export const decemberArticles: Record<string, Article> = {
       {
         "heading": "What should the client copy include?",
         "paragraphs": [
-          "Verify the instructions with the supplier. Mark a pickup point as pending if it has yet to be assigned, and send the confirmed details when available."
+          "Verify the instructions with the supplier. Mark a pickup point as pending if it has yet to be assigned, and send the confirmed details when available.",
+          "Here is a sample instruction. “Meet at the east entrance of [venue and address] by 08:45 for the 09:00 tour. Make your own way there. Look for [operator sign]. If delayed, call [local contact number].” Replace the placeholders with confirmed details before sending."
         ],
         "bullets": [
           "The exact address and an identifiable entrance or pickup bay.",
@@ -185,7 +218,11 @@ export const decemberArticles: Record<string, Article> = {
         }
       }
     ],
-    "cta": "Review your itinerary for unclear pickup details before sending it to travellers."
+    cta: {
+      heading: "Will travellers know where to meet?",
+      text: "Paste the pickup instructions, reporting times and tour start times. Replace personal phone numbers with placeholders and confirm the final directions with the operator.",
+      label: "Review pickup details",
+    }
   },
   "hotel-rooming-mismatch-example": {
     "title": "Worked Itinerary Review: When a Hotel and Rooming Plan Don’t Match",
