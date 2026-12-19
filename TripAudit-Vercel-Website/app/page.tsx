@@ -34,7 +34,7 @@ export default function Home() {
 
       <section className="hero" id="top">
         <div className="hero-copy">
-          <p className="eyebrow">Itinerary quality control for travel professionals</p>
+          <p className="eyebrow">AI itinerary checker for travel professionals</p>
           <h1>Catch itinerary problems <em>before your client does.</em></h1>
           <p className="lead">{overview}</p>
           <div className="hero-actions"><a className="button" href="https://app.touraudit.com">Review an itinerary <Arrow /></a><a className="text-link" href="/how-it-works">See how it works ↓</a></div>

@@ -27,7 +27,7 @@ const questions = [
   ["Does TourAudit make bookings or change the itinerary?", "No. TourAudit reviews the supplied text. It does not book services, confirm availability or automatically change the consultant’s itinerary."],
   ["Can TourAudit review family, group and multi-city trips?", "It can review the information supplied for different trip types, including family and multi-city itineraries. The quality of the review depends on whether relevant traveller, rooming, transport and service details are included."],
   ["Does TourAudit verify quoted prices or check agency policies?", scope],
-  ["Is TourAudit free?", [pilot, professional, activation].join(" ")],
+  ["Can I check an itinerary for free with TourAudit?", [pilot, "Paste your itinerary text in the app and run a review. If you reach the pilot limit, the paid plan is optional.", professional, activation].join(" ")],
   ["How can I report an unhelpful finding?", "Use the feedback option shown after an eligible review, or contact the TourAudit team without sending confidential traveller information."],
 ];
 
@@ -46,6 +46,7 @@ export default function FaqPage() {
     <JsonLd data={faqStructuredData} />
     <ContentPage eyebrow="Frequently asked questions" title="Clear answers about TourAudit." introduction="Find out what to submit, what the review can identify and which decisions remain with the travel professional.">
       <div className="faq-list">{questions.map(([question, answer]) => <section key={question}><h2>{question}</h2><p>{answer}</p></section>)}</div>
+      <p>Trying the free pilot? <Link href="/insights/review-travel-itinerary-before-booking">See what to include in a draft</Link> or <a href="https://app.touraudit.com/">open the itinerary checker</a>.</p>
       <aside className="principle"><h2>How is TourAudit different from ChatGPT or Gemini?</h2><p>General AI tools can review an itinerary when given suitable instructions. TourAudit brings travel-operational checks into a repeatable workflow designed for consultants. <Link className="text-link" href="/why-touraudit">Read the full comparison →</Link></p></aside>
     </ContentPage>
   </>;
