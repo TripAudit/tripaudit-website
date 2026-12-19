@@ -22,7 +22,8 @@ export const decemberArticles: Record<string, Article> = {
         "heading": "How can an undecided hotel affect the plan?",
         "paragraphs": [
           "Suppose your draft has a 09:00 guided tour and two hotel options in different parts of the city. Whether breakfast and the tour fit depends on how long it takes to reach the meeting point and how early the operator asks travellers to arrive.",
-          "Ask the operator for its meeting and reporting times. Compare the journey from each hotel at the relevant time of day. If neither gives you enough time, look for a later tour or revisit the hotel shortlist."
+          "Ask the operator for its meeting and reporting times. Compare the journey from each hotel at the relevant time of day. If neither gives you enough time, look for a later tour or revisit the hotel shortlist.",
+          "For an 08:45 meeting, a 15-minute walk from Hotel A means leaving by 08:30 even with no spare time. A 40-minute journey from Hotel B means leaving by 08:05. If breakfast starts at 08:00 at both hotels, ask about an earlier breakfast or a later tour before choosing a room."
         ]
       },
       {
@@ -82,7 +83,8 @@ export const decemberArticles: Record<string, Article> = {
       {
         "heading": "Would the traveller know where to go?",
         "paragraphs": [
-          "If an itinerary says “airport pickup included,” check that travellers also know where to meet the driver, what sign to look for and whom to contact if the flight is delayed. Ask the transfer supplier for confirmed instructions."
+          "If an itinerary says “airport pickup included,” check that travellers also know where to meet the driver, what sign to look for and whom to contact if the flight is delayed. Ask the transfer supplier for confirmed instructions.",
+          "Imagine the itinerary promises a driver in the arrivals hall but the voucher directs guests to a transport desk. Ask the operator which instruction applies. Replace the outdated direction everywhere the traveller will see it, including the arrival summary."
         ]
       },
       {
@@ -124,7 +126,8 @@ export const decemberArticles: Record<string, Article> = {
       {
         "heading": "What should you check on the arrival day?",
         "paragraphs": [
-          "An overnight train may arrive hours before the next hotel’s check-in. Confirm when the room will be available and whether the hotel can store luggage. If early check-in matters, check whether it can be confirmed and whether it costs extra."
+          "An overnight train may arrive hours before the next hotel’s check-in. Confirm when the room will be available and whether the hotel can store luggage. If early check-in matters, check whether it can be confirmed and whether it costs extra.",
+          "If the train arrives at 07:00 and room access starts at 15:00, the group has eight hours between arrival and check-in. Even with luggage storage, guests may have nowhere to shower before a morning event. Ask the hotel what it can guarantee before promising time to freshen up."
         ]
       },
       {
@@ -161,7 +164,8 @@ export const decemberArticles: Record<string, Article> = {
       {
         "heading": "What should the client copy include?",
         "paragraphs": [
-          "Verify the instructions with the supplier. Mark a pickup point as pending if it has yet to be assigned, and send the confirmed details when available."
+          "Verify the instructions with the supplier. Mark a pickup point as pending if it has yet to be assigned, and send the confirmed details when available.",
+          "Here is a sample instruction. “Meet at the east entrance of [venue and address] by 08:45 for the 09:00 tour. Make your own way there. Look for [operator sign]. If delayed, call [local contact number].” Replace the placeholders with confirmed details before sending."
         ],
         "bullets": [
           "The exact address and an identifiable entrance or pickup bay.",
