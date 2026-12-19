@@ -13,7 +13,7 @@ Work through the tasks individually. Day ranges are planning estimates. AI-09 re
 | AI-01 | Read-only technical audit | 1–3 | Complete | [Audit](#audit01) · limits recorded |
 | AI-02 | PRENCH and analytics baseline | 1–3 | Complete · Gemini | [Baseline record](#baseline02) |
 | AI-03 | Crawler access and discovery files | 4–7 | Implemented · release pending | [PR #26](https://github.com/TripAudit/tripaudit-website/pull/26) |
-| AI-04 | Product facts and structured data | 8–14 | Pending | Audit findings |
+| AI-04 | Product facts and structured data | 8–14 | Implemented · release pending | [PR #27](https://github.com/TripAudit/tripaudit-website/pull/27) |
 | AI-05 | Existing guides and internal links | 15–25 | Pending | Check PR #24 first |
 | AI-06 | Commercial discovery pages | 26–40 | Pending | Content gap analysis |
 | AI-07 | Original worked examples | 41–60 | Pending | Verified examples |
@@ -126,10 +126,21 @@ The branch sitemap function returned the same 33 distinct public URLs as product
 
 ## AI-04 · Product facts and structured data
 
-- [ ] Reconcile the homepage, How it works, What it reviews, Why TourAudit, FAQ and plan terms. Verify intended users, pilot access, price, validity, activation and limitations against the actual offer.
-- [ ] Inspect existing Organization, SoftwareApplication, Article and BreadcrumbList markup. Add only applicable missing information supported by visible text. Avoid unsupported ratings, guaranteed feasibility or live supplier verification claims.
+- [x] Reconcile the homepage, How it works, What it reviews, Why TourAudit, FAQ and plan terms. Verify intended users, pilot access, price, validity, activation and limitations against the actual offer.
+- [x] Inspect existing Organization, SoftwareApplication, Article and BreadcrumbList markup. Add only applicable missing information supported by visible text. Avoid unsupported ratings, guaranteed feasibility or live supplier verification claims.
 
 Done when representative pages pass markup validation and a human comparison of displayed facts with structured data.
+
+### AI-04 verification · 19 December 2026
+
+[PR #27](https://github.com/TripAudit/tripaudit-website/pull/27) branches from main independently of #26. The live subscription request page and policy confirmed US$5 for 50 reviews over 30 days from manual activation. The comparison previously described a future monthly service. Aligned the comparison, FAQ and homepage. Clarified supplier rate and agency policy checks on the scope page and FAQ.
+
+The existing Organization and WebSite IDs are shared across markup. SoftwareApplication reflects both public offers. Article and BreadcrumbList use the published Insights route, retaining publication guards and omitting unknown dates. No invented ratings, authors or review claims. Google requires genuine review or rating evidence for its software app rich result. This is a semantic markup change only.
+
+Local production build, TypeScript, ESLint and [Vercel build](https://vercel.com/orange-clues/tripaudit-website/CxTvPvwdT8B4S3vJCu63hfVpQRja) passed at a0b33f9. Tested 33 sitemap URLs including 19 guide pages, a missing article, visible copy parity, unchanged sitemap and robots responses, and 21 static layout checks. Run node scripts/check-structured-data.mjs against the local production server to repeat the core tests.
+
+- [ ] Verify hosted HTML after authenticated preview access. Preview redirected to Vercel protection and the connector could not retrieve the deployment.
+- [ ] Following an approved release, compare live metadata with the published content and record the release date. AI-03 remains independently pending.
 
 ## AI-05 · Existing guides and internal links
 
@@ -184,3 +195,4 @@ Done when the day-90 review compares results with the baseline and records follo
 | 19 Dec 2026 | Website audit | AI-01 | Read-only findings recorded above. No change deployed. | AI-02 baseline |
 | 19 Dec 2026 | Programme review | AI-02 | Gemini v1 observation recorded privately. Remaining providers untested. | AI-03 discovery files |
 | 19 Dec 2026 | Website | AI-03 | PR #26 implemented and locally checked. | Protected preview and production verification pending |
+| 19 Dec 2026 | Website | AI-04 | [PR #27](https://github.com/TripAudit/tripaudit-website/pull/27) locally verified and Vercel build passed. | Hosted checks and release pending |
