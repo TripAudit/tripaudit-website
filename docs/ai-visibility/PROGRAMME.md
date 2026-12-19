@@ -13,8 +13,8 @@ Work through the tasks individually. Day ranges are planning estimates. AI-09 re
 | AI-01 | Read-only technical audit | 1–3 | Complete | [Audit](#audit01) · limits recorded |
 | AI-02 | PRENCH and analytics baseline | 1–3 | Complete · Gemini | [Baseline record](#baseline02) |
 | AI-03 | Crawler access and discovery files | 4–7 | Implemented · release pending | [PR #26](https://github.com/TripAudit/tripaudit-website/pull/26) |
-| AI-04 | Product facts and structured data | 8–14 | Implemented · release pending | [PR #27](https://github.com/TripAudit/tripaudit-website/pull/27) |
-| AI-05 | Existing guides and internal links | 15–25 | A audited · B proposed · C–G pending | [Audit #28](https://github.com/TripAudit/tripaudit-website/pull/28) · [Copy #29](https://github.com/TripAudit/tripaudit-website/pull/29) |
+| AI-04 | Product facts and structured data | 8–14 | Three guide routes need correction · release pending | [PR #27](https://github.com/TripAudit/tripaudit-website/pull/27) |
+| AI-05 | Existing guides and internal links | 15–25 | A audited · B proposed · [C drafted #30](https://github.com/TripAudit/tripaudit-website/pull/30) · D–G pending | [Audit #28](https://github.com/TripAudit/tripaudit-website/pull/28) · [Copy #29](https://github.com/TripAudit/tripaudit-website/pull/29) |
 | AI-06 | Commercial discovery pages | 26–40 | Pending | Content gap analysis |
 | AI-07 | Original worked examples | 41–60 | Pending | Verified examples |
 | AI-08 | Independent coverage | 30–90 | Pending | Published reference material |
@@ -137,7 +137,7 @@ Done when representative pages pass markup validation and a human comparison of 
 
 The existing Organization and WebSite IDs are shared across markup. SoftwareApplication reflects both public offers. Article and BreadcrumbList use the published Insights route, retaining publication guards and omitting unknown dates. No invented ratings, authors or review claims. Google requires genuine review or rating evidence for its software app rich result. This is a semantic markup change only.
 
-Local production build, TypeScript, ESLint and [Vercel build](https://vercel.com/orange-clues/tripaudit-website/CxTvPvwdT8B4S3vJCu63hfVpQRja) passed at a0b33f9. Tested 33 sitemap URLs including 19 guide pages, a missing article, visible copy parity, unchanged sitemap and robots responses, and 21 static layout checks. Run node scripts/check-structured-data.mjs against the local production server to repeat the core tests.
+Local production build, TypeScript, ESLint and [Vercel build](https://vercel.com/orange-clues/tripaudit-website/CxTvPvwdT8B4S3vJCu63hfVpQRja) passed at a0b33f9. Correction from AI-05C validation: the initial local AI-04 build omitted three dedicated guide routes, so the original 19-guide schema pass overstated coverage. The pre-send, common problems and impractical itineraries pages (G02–G04) render ArticlePage directly, bypassing the dynamic route where #27 adds Article and BreadcrumbList. Ensure markup is emitted once per page on both paths and rerun with all three routes present before release. Run node scripts/check-structured-data.mjs against the local production server to repeat the core tests.
 
 - [ ] Verify hosted HTML after authenticated preview access. Preview redirected to Vercel protection and the connector could not retrieve the deployment.
 - [ ] Following an approved release, compare live metadata with the published content and record the release date. AI-03 remains independently pending.
@@ -195,6 +195,7 @@ Done when the day-90 review compares results with the baseline and records follo
 | 19 Dec 2026 | Website audit | AI-01 | Read-only findings recorded above. No change deployed. | AI-02 baseline |
 | 19 Dec 2026 | Programme review | AI-02 | Gemini v1 observation recorded privately. Remaining providers untested. | AI-03 discovery files |
 | 19 Dec 2026 | Website | AI-03 | PR #26 implemented and locally checked. | Protected preview and production verification pending |
-| 19 Dec 2026 | Website | AI-04 | [PR #27](https://github.com/TripAudit/tripaudit-website/pull/27) locally verified and Vercel build passed. | Hosted checks and release pending |
+| 19 Dec 2026 | Website | AI-04 | [PR #27](https://github.com/TripAudit/tripaudit-website/pull/27) Vercel build passed. Local guide coverage corrected below. | Route correction, verification and release pending |
 | 19 Dec 2026 | Editorial audit | AI-05A | [PR #28](https://github.com/TripAudit/tripaudit-website/pull/28) reviewed 19 published guides. No website edits. | Review findings before AI-05B. |
 | 19 Dec 2026 | Editorial review | AI-05B | [PR #29](https://github.com/TripAudit/tripaudit-website/pull/29) compares all 19 guides. No edits published. | Review the proposed wording and scope before implementation. |
+| 19 Dec 2026 | Editorial implementation | AI-05C | [Draft #30](https://github.com/TripAudit/tripaudit-website/pull/30) covers eight buyer questions across eight changed guides. Verified 19 guide metadata and link sets with the three explicit routes, 33 sitemap pages, three expected 404s and 57 static layout samples. | Editorial review pending. AI-03 and AI-04 remain unmerged. |
