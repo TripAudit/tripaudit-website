@@ -27,6 +27,7 @@ export const scheduledArticles: Record<string, Article> = {
       { heading: "Use a short pre-send checklist", bullets: ["Are flight or train details confirmed?", "Is hotel access realistic?", "Is the first activity flexible?", "Is the departure buffer sufficient?", "Do pickup dates match cross-midnight services?", "Does the wording explain uncertainty?"], paragraphs: ["Arrival and departure days deserve their own review, not a quick glance at the endpoints. See how this fits into the broader TourAudit approach in How It Works and the complete itinerary review checklist."] }
     ],
     related: [
+      { href: "/insights/arrival-day-museum-check-in", label: "Work back from a museum check-in deadline after landing" },
       { href: "/how-it-works", label: "See how TourAudit works" },
       { href: "/insights/how-to-review-a-travel-itinerary-before-sending", label: "Read the complete pre-send review guide" }
     ]
