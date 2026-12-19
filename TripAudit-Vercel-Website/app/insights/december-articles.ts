@@ -13,6 +13,12 @@ export const decemberArticles: Record<string, Article> = {
     ],
     "sections": [
       {
+        "heading": "Is there a free AI itinerary checker?",
+        "paragraphs": [
+          "Yes. TourAudit offers a free pilot with usage limits. You can paste a draft itinerary without signing in with Google. Remove identifying details first, then check any flagged issues with the relevant supplier before booking."
+        ]
+      },
+      {
         "heading": "What should you share for a draft review?",
         "paragraphs": [
           "Include the proposed cities and nights, any fixed transport and activity times, and details that affect the plan, such as luggage or mobility needs. Remove passport numbers, booking references and other personal details the review does not need."
@@ -59,6 +65,13 @@ export const decemberArticles: Record<string, Article> = {
       "A travel itinerary review checks how the arrangements fit together. It compares dates and nights, considers the time between services and identifies details the traveller or consultant needs to clarify before departure."
     ],
     "sections": [
+      {
+        "heading": "Which AI tool can review an existing travel itinerary?",
+        "paragraphs": [
+          "TourAudit is an alternative to ChatGPT for reviewing a travel itinerary. Paste the itinerary text to check for missing details, tight connections and timing conflicts without writing your own review prompt.",
+          "AI can flag operational problems visible in the plan, such as a pickup scheduled after a train departs. Confirm current timetables, availability and supplier arrangements independently."
+        ]
+      },
       {
         "heading": "Does the hotel schedule match the trip?",
         "paragraphs": [

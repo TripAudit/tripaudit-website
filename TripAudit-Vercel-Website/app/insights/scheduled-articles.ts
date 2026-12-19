@@ -59,8 +59,7 @@ export const scheduledArticles: Record<string, Article> = {
     readTime: "7 min read",
     publishDate: "2026-11-03T00:00:00+05:30",
     intro: [
-      "Multi-city itineraries can appear complete because every destination has a hotel and every sector has transport. The hidden weakness is often the relationship between them: the order creates backtracking, a two-night stay provides only one usable day, or the final city does not suit the departure.",
-      "Reviewing routing and night allocation together reveals whether the journey works as a whole."
+      "List each overnight stop in order, then subtract arrival and departure commitments from the time in each city. A late arrival and an early departure can leave just one full day in a two-night stay. Check whether that day is enough for the main reason for visiting."
     ],
     sections: [
       { heading: "Draw the route before reading the daily detail", paragraphs: ["Write the arrival point, each overnight city and the departure point in order. This simple view makes repeated sectors, geographical reversals and unnecessary returns easier to see."] },
@@ -69,7 +68,7 @@ export const scheduledArticles: Record<string, Article> = {
       { heading: "Check the weakest connection", paragraphs: ["A route is only as reliable as its least forgiving sector. Review short changes, separate tickets, the last service of the day, seasonal routes and stations that require a transfer across the city."], bullets: ["Minimum connection time", "Reservation requirements", "Luggage handling", "Backup service availability", "Consequences of a missed connection"], link: {"href":"/insights/train-connections-beyond-timetable","label":"Review a train connection beyond the timetable"} },
       { heading: "Match night allocation to the reason for visiting", paragraphs: ["A transit stop, major sightseeing base and resort stay do not need the same allocation. Check whether the promised experiences fit the time available and whether frequent hotel changes undermine the intended pace."] },
       { heading: "Review the final city against departure logistics", paragraphs: ["Confirm the final overnight location, airport or station, reporting time and transfer duration. If the client must reverse the route for departure, consider whether an open-jaw flight or different final allocation is more sensible."] },
-      { heading: "Run a consistency pass", bullets: ["Do total hotel nights match the trip duration?", "Does every intercity movement exist?", "Are dates continuous?", "Are city names and stations correct?", "Is each stay long enough for its purpose?", "Does the final stay support departure?"], paragraphs: ["This review protects both practicality and client expectation. It is especially useful before transport is ticketed and changes become expensive."] }
+      { heading: "Run a consistency pass", bullets: ["Can you account for every night, including nights in transit?", "Does every intercity movement exist?", "Are dates continuous?", "Are city names and stations correct?", "Is each stay long enough for its purpose?", "Does the final stay support departure?"], paragraphs: ["This review protects both practicality and client expectation. It is especially useful before transport is ticketed and changes become expensive."] }
     ],
     related: [
       { href: "/insights/why-correct-itineraries-can-be-impractical", label: "Why correct itineraries can still be impractical" },
@@ -134,11 +133,10 @@ export const scheduledArticles: Record<string, Article> = {
     readTime: "7 min read",
     publishDate: "2026-11-13T00:00:00+05:30",
     intro: [
-      "An itinerary can look polished while important decisions remain hidden. Missing information may prevent a proper review, create the wrong expectation or force the operations team to make assumptions later.",
-      "The right response is not to invent precision. It is to identify what is missing, decide when it must be known and state any temporary assumption clearly."
+      "Resolve missing details that could change what you promise the client. For example, confirm that a room can accommodate the family before quoting it. A pickup time can stay provisional if you explain when you will confirm it and no other booking depends on it."
     ],
     sections: [
-      { heading: "Traveller information", paragraphs: ["Confirm the number of travellers, children's ages, rooming, mobility, dietary needs and relevant assistance. These details affect price, service eligibility, vehicle capacity and daily suitability."], bullets: ["Names and ages at travel", "Room and bedding needs", "Mobility or accessibility requirements", "Dietary requirements", "Luggage or special equipment"] },
+      { heading: "Traveller information", paragraphs: ["Confirm the group size, children’s ages at travel, rooming and any assistance needed. Keep the details below in your agency records.", "Before pasting an itinerary into TourAudit, remove names, booking references and sensitive personal details. Describe practical needs in general terms, such as step-free access."], bullets: ["Names and ages at travel", "Room and bedding needs", "Mobility or accessibility requirements", "Dietary requirements", "Luggage or special equipment"] },
       { heading: "Arrival, departure and intercity transport", paragraphs: ["Flight numbers, terminals, train stations and timings connect the itinerary's major parts. Without them, arrival-day activities, transfers and the final departure margin cannot be reviewed reliably."] },
       { heading: "Accommodation details", paragraphs: ["A star category without a hotel name or area is not enough to assess location. Confirm property, room type, occupancy, meal plan, check-in terms, taxes and whether special requests are guaranteed."], link: {"href":"/insights/hotel-location-checks","label":"Review how hotel location affects the daily plan"} },
       { heading: "Activity operating details", paragraphs: ["Review dates, opening patterns, duration, meeting point, ticket type, guide language, age limits and physical requirements. Mark live details that must be reconfirmed closer to travel."] },
@@ -339,8 +337,7 @@ export const scheduledArticles: Record<string, Article> = {
   "readTime": "4 min read",
   "publishDate": "2026-12-01T09:00:00+05:30",
   "intro": [
-    "A proposal often changes several times before travel. A hotel is replaced, a transfer moves to a different time, or a tour is confirmed with a different meeting arrangement. Each change may be correct in one document and absent from another.",
-    "The final itinerary should describe the trip that has been arranged. A polished document can still carry an earlier version of the booking."
+    "Tour operators can prevent handover errors by comparing the final itinerary with the latest confirmation for each service. When a hotel changes, check the transfer destination, the next morning’s pickup and the address in the client copy. Assign any unresolved change to someone who can confirm it."
   ],
   "sections": [
     {
@@ -398,10 +395,15 @@ export const scheduledArticles: Record<string, Article> = {
   "readTime": "4 min read",
   "publishDate": "2026-12-04T09:00:00+05:30",
   "intro": [
-    "An itinerary review is useful when it helps a consultant decide what to do next. A long list of observations can have the opposite effect if a missed transfer and a minor wording suggestion receive the same attention.",
-    "The first step is to judge each finding against the itinerary, the booking stage and what you already know about the client."
+    "Fix confirmed problems that could disrupt the trip first. Send unresolved questions to the supplier and leave optional improvements until you know the arrangements work. A missed transfer deserves attention before a wording change."
   ],
   "sections": [
+    {
+      "heading": "What tools can travel agents use for itinerary quality control?",
+      "paragraphs": [
+        "Use a checklist to track essential details, booking records to verify services and an AI review tool such as TourAudit to flag possible conflicts. If the records disagree, ask the supplier to confirm the arrangement before changing the client copy."
+      ]
+    },
     {
       "heading": "Deal with problems that could prevent the trip from working",
       "paragraphs": [
