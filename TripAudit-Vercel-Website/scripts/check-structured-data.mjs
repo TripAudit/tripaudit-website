@@ -1,4 +1,5 @@
 // Run after npm run build and npm start. Pass an optional local port as argument 1.
+import { readFileSync } from "node:fs";
 import assert from "node:assert/strict";
 
 const origin = "https://www.touraudit.com";
@@ -26,6 +27,17 @@ const sitemap = await read("/sitemap.xml");
 const paths = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => new URL(m[1]).pathname);
 const guides = paths.filter(path => path.startsWith("/insights/"));
 assert.ok(guides.length > 0);
+// Without these dedicated routes Next falls back to [slug], masking missing markup.
+const manifest = JSON.parse(readFileSync(".next/server/app-paths-manifest.json", "utf8"));
+for (const slug of [
+  "10-common-itinerary-problems",
+  "how-to-review-a-travel-itinerary-before-sending",
+  "why-correct-itineraries-can-be-impractical",
+]) {
+  const path = "/insights/" + slug;
+  assert.ok(manifest[path + "/page"], "Missing dedicated route " + path);
+  assert.ok(guides.includes(path), "Missing sitemap entry " + path);
+}
 for (const path of paths) {
   const html = await read(path);
   const graph = nodes(html);
@@ -45,6 +57,8 @@ for (const path of paths) {
   if (guides.includes(path)) {
     const article = one(graph, "Article");
     assert.equal(article.url, origin + path);
+    assert.equal(article.mainEntityOfPage, article.url);
+    assert.equal(article["@id"], article.url + "#article");
     assert.equal(article.publisher["@id"], publisher["@id"]);
     assert.equal(article.isPartOf["@id"], website["@id"]);
     assert.ok(article.headline && article.description);

@@ -1,3 +1,6 @@
+import { notFound } from "next/navigation";
+import JsonLd from "../components/JsonLd";
+import { site, websiteId, organizationId } from "../product";
 import Link from "next/link";
 import { articles, type Article } from "./article-data";
 import { formatPublishDate, isArticlePublished } from "./publication";
@@ -13,12 +16,45 @@ function isArticleLinkAvailable(href: string) {
 export default function ArticlePage({ article }: { article: Article }) {
   const publishDate = formatPublishDate(article.publishDate);
   const currentSlug = Object.entries(articles).find(([, candidate]) => candidate === article)?.[0];
+  if (!currentSlug || !isArticlePublished(article)) notFound();
+
+  const url = site + "/insights/" + currentSlug;
+  const trail = [
+    { name: "Home", item: site + "/" },
+    { name: "Insights", item: site + "/insights" },
+    { name: article.title, item: url },
+  ];
   const otherArticles = Object.entries(articles)
     .filter(([slug, candidate]) => slug !== currentSlug && isArticlePublished(candidate))
     .sort(([, a], [, b]) => new Date(b.publishDate ?? 0).getTime() - new Date(a.publishDate ?? 0).getTime())
     .slice(0, 3);
 
   return <main className="article-page">
+    <JsonLd data={{
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "@id": url + "#article",
+          url,
+          mainEntityOfPage: url,
+          isPartOf: { "@id": websiteId },
+          publisher: { "@id": organizationId },
+          headline: article.title,
+          description: article.description,
+          articleSection: article.category,
+          datePublished: article.publishDate,
+          inLanguage: "en",
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": url + "#breadcrumbs",
+          itemListElement: trail.map((entry, index) => ({
+            "@type": "ListItem", position: index + 1, ...entry,
+          })),
+        },
+      ],
+    }} />
     <SiteHeader />
     <article>
       <div className="article-hero">
