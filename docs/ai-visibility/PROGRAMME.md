@@ -17,7 +17,7 @@ Work through the tasks individually. Day ranges are planning estimates. AI-09 re
 | AI-05 | Existing guides and internal links | 15–25 | A audited · B proposed · [C live #30](https://github.com/TripAudit/tripaudit-website/pull/30) · [D live #31](https://github.com/TripAudit/tripaudit-website/pull/31) · [E live #32](https://github.com/TripAudit/tripaudit-website/pull/32) · [F live #33](https://github.com/TripAudit/tripaudit-website/pull/33) · [G checked #34](https://github.com/TripAudit/tripaudit-website/pull/34) · [H live #35](https://github.com/TripAudit/tripaudit-website/pull/35) · live · comparison 17 Jan 2027 | [Audit #28](https://github.com/TripAudit/tripaudit-website/pull/28) · [Copy #29](https://github.com/TripAudit/tripaudit-website/pull/29) |
 | AI-06 | Commercial discovery pages | 26–40 | Draft · release pending | [Analysis and candidate #37](https://github.com/TripAudit/tripaudit-website/pull/37) |
 | AI-07 | Original worked examples | 41–60 | Draft · release pending | [Worked examples #38](https://github.com/TripAudit/tripaudit-website/pull/38) |
-| AI-08 | Independent coverage | 30–90 | Research complete · outreach pending | [Register and drafts #39](https://github.com/TripAudit/tripaudit-website/pull/39) |
+| AI-08 | Independent coverage | 30–90 | AI-08A sent · monitoring active | [Register and drafts #39](https://github.com/TripAudit/tripaudit-website/pull/39) |
 | AI-09 | Measurement and reporting | 1–90 | In progress · compare 17 Jan 2027 | Baseline and change log |
 
 Update the row after each review. Use Pending, In progress, Blocked, Deferred or Complete. Log the date, owner, evidence link, decision and next action below. Distinguish a merged change from a verified production release. Keep private figures, reports, customer data and individual prompts containing personal information out of this public repository.
@@ -172,7 +172,8 @@ Done when examples are reproducible, editorially checked and linked to relevant 
 
 - [x] Shortlist travel technology directories, agency publications, professional communities, associations and relevant review sites by audience fit and editorial standards.
 - [x] Prepare factual descriptions, examples and a register separating proposed, submitted, published and declined items.
-- [ ] Obtain approval before sending or submitting anything. Verify published items individually.
+- [x] AI-08A approved and sent to E1, D1 and E2. Obtain separate approval for further outreach.
+- [ ] Check responses and verify published items individually.
 
 Done when each opportunity has a documented disposition and any published mention has a checked URL, date and accuracy review.
 
@@ -217,3 +218,4 @@ Done when the day-90 review compares results with the baseline and records follo
 | 19 Dec 2026 | Website | AI-06 | [Draft #37](https://github.com/TripAudit/tripaudit-website/pull/37) maps five needs to four existing pages and one new operator workflow. All 34 candidate routes passed locally. | Review before release. Keep the original 19 guides fixed for 17 Jan 2027 and track the new page separately if published. |
 | 19 Dec 2026 | Website | AI-07 | [Draft #38](https://github.com/TripAudit/tripaudit-website/pull/38) covers a museum deadline and a four-day Switzerland–Italy itinerary. Timing, links, schema and layouts passed independently and with #37 locally. | Both drafts pending. Keep these examples separate from the original measurement cohort. |
 | 19 Dec 2026 | Independent coverage | AI-08 | [Draft #39](https://github.com/TripAudit/tripaudit-website/pull/39) assesses nine opportunities. Three proposed, five deferred and one excluded. Three unsent drafts use live pages. | No external activity or verified placements from this work. Approval pending. #37 and #38 remain unreleased. |
+| 19 Dec 2026 | Independent coverage | AI-08A | [Register](https://github.com/TripAudit/tripaudit-website/blob/docs/ai-08-independent-coverage/docs/ai-visibility/AI-08.md) updated. TravelAge West and Travel Weekly pitches and Directoury eligibility inquiry verified in Sent. | Daily response and publication monitoring active. No verified placement at dispatch. |
