@@ -14,6 +14,7 @@ export const decemberArticles: Record<string, Article> = {
     "sections": [
       {
         "heading": "What should you share for a draft review?",
+        link: { href: "/insights/multi-city-routing-night-allocation", label: "Test your route against the time available in each city" },
         "paragraphs": [
           "Include the proposed cities and nights, any fixed transport and activity times, and details that affect the plan, such as luggage or mobility needs. Remove passport numbers, booking references and other personal details the review does not need."
         ]
@@ -81,6 +82,7 @@ export const decemberArticles: Record<string, Article> = {
       },
       {
         "heading": "Would the traveller know where to go?",
+        link: { href: "/insights/travel-itinerary-meeting-points", label: "Check what travellers need to know at the meeting point" },
         "paragraphs": [
           "If an itinerary says “airport pickup included,” check that travellers also know where to meet the driver, what sign to look for and whom to contact if the flight is delayed. Ask the transfer supplier for confirmed instructions."
         ]
@@ -111,6 +113,7 @@ export const decemberArticles: Record<string, Article> = {
     "sections": [
       {
         "heading": "How do you count a night spent in transit?",
+        link: { href: "/insights/multi-city-routing-night-allocation", label: "Check how much usable time each overnight stay gives you" },
         "paragraphs": [
           "This illustrative trip has six nights away and five hotel nights. If the proposal promises six hotel nights, check what was agreed with the client before correcting the description."
         ],
@@ -153,6 +156,7 @@ export const decemberArticles: Record<string, Article> = {
     "sections": [
       {
         "heading": "Is pickup included, or do travellers make their own way?",
+        link: { href: "/insights/private-vs-shared-services", label: "Compare private and shared pickup arrangements" },
         "paragraphs": [
           "For a hotel pickup, confirm which hotel the supplier serves, where the vehicle stops and when travellers should be ready. If travellers make their own way, say so and allow time to reach the meeting point.",
           "For example, a 09:00 tour could require reporting at 08:45. If a transfer reaches the hotel at 08:30, the consultant still needs to account for luggage and the journey to the meeting point."

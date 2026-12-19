@@ -14,7 +14,12 @@ export default function ArticlePage({ article }: { article: Article }) {
   const publishDate = formatPublishDate(article.publishDate);
   const currentSlug = Object.entries(articles).find(([, candidate]) => candidate === article)?.[0];
   const otherArticles = Object.entries(articles)
-    .filter(([slug, candidate]) => slug !== currentSlug && isArticlePublished(candidate))
+    .filter(([slug, candidate]) => {
+      const href = `/insights/${slug}`;
+      return slug !== currentSlug && isArticlePublished(candidate)
+        && !article.sections.some(section => section.link?.href === href)
+        && !article.related?.some(item => item.href === href);
+    })
     .sort(([, a], [, b]) => new Date(b.publishDate ?? 0).getTime() - new Date(a.publishDate ?? 0).getTime())
     .slice(0, 3);
 

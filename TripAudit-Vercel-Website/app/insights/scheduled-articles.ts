@@ -15,7 +15,7 @@ export const scheduledArticles: Record<string, Article> = {
     sections: [
       { heading: "Start with the complete arrival sequence", paragraphs: ["Work forward from the scheduled landing time. Allow for immigration, baggage collection, customs, meeting the driver, traffic, hotel registration and any waiting created by an early check-in. A 10:00 landing does not mean the client is ready for sightseeing at 10:30."] },
       { heading: "Treat uncertain flight details as a planning gap", paragraphs: ["If the flight number or arrival time is not confirmed, avoid attaching a fixed attraction to the first day. State what is provisional, ask for the missing detail and keep the plan flexible until the transport is known."] },
-      { heading: "Check whether the first activity can tolerate delay", paragraphs: ["A walk at leisure may be moved. A timed museum ticket, show, cruise or last cable-car departure may not. The less flexible the service, the more arrival margin the itinerary needs."], bullets: ["Ticket change and cancellation terms", "Last entry or final departure", "Distance from the hotel", "Meal and rest time before the activity", "A workable alternative if the flight is late"] },
+      { heading: "Check whether the first activity can tolerate delay", paragraphs: ["A walk at leisure may be moved. A timed museum ticket, show, cruise or last cable-car departure may not. The less flexible the service, the more arrival margin the itinerary needs."], bullets: ["Ticket change and cancellation terms", "Last entry or final departure", "Distance from the hotel", "Meal and rest time before the activity", "A workable alternative if the flight is late"], link: { href: "/insights/timed-tickets-flexibility-itinerary", label: "Test whether a timed visit fits after arrival" } },
       { heading: "Review early hotel access", paragraphs: ["Standard check-in may be several hours after arrival. Confirm whether early check-in is included, requested but not guaranteed, or unavailable. If luggage storage is the fallback, explain it and make sure the first-day programme suits travellers who may not have changed or rested."], link: {"href":"/insights/hotel-location-checks","label":"Check whether the hotel works for the full itinerary"} },
       { heading: "Work backwards on departure day", paragraphs: ["Begin with the airline or operator's recommended reporting time, then add the transfer, traffic margin, hotel check-out and time to collect luggage. A final activity should end early enough that one modest delay does not threaten the flight or train."] },
       { heading: "Check overnight and cross-midnight travel carefully", paragraphs: ["A flight departing shortly after midnight belongs operationally to the previous evening. Confirm the hotel night, pickup date and day label. These details are common sources of one-day errors."] },
@@ -38,8 +38,8 @@ export const scheduledArticles: Record<string, Article> = {
       "The useful question is not simply whether the hotel is central. It is whether the location works for this particular programme and these particular travellers."
     ],
     sections: [
-      { heading: "Map the hotel against the actual programme", paragraphs: ["List the places the client will repeatedly visit: meeting points, stations, attractions, restaurants and departure hubs. A hotel close to one landmark may be inconvenient for the rest of the trip. Review the total movement it creates, not the marketing description."] },
-      { heading: "Check practical access, not straight-line distance", paragraphs: ["A short distance can involve steep streets, bridges, stairs, pedestrian zones or infrequent public transport. Confirm where a vehicle can stop and what the traveller must do between the drop-off point and reception."] },
+      { heading: "Map the hotel against the actual programme", paragraphs: ["List the places the client will repeatedly visit: meeting points, stations, attractions, restaurants and departure hubs. A hotel close to one landmark may be inconvenient for the rest of the trip. Review the total movement it creates, not the marketing description."], link: { href: "/insights/review-travel-itinerary-before-booking", label: "Compare two hotels against a morning tour departure" } },
+      { heading: "Check practical access, not straight-line distance", paragraphs: ["A short distance can involve steep streets, bridges, stairs, pedestrian zones or infrequent public transport. Confirm where a vehicle can stop and what the traveller must do between the drop-off point and reception."], link: { href: "/insights/driver-hours-private-tour-itinerary", label: "Check where a private vehicle can actually stop" } },
       { heading: "Review the first and last transfer", paragraphs: ["Airport and station access matters most when arrival is late, departure is early or the group has significant luggage. Compare the saving on the room with any extra private transfers, taxis or lost holiday time."], link: {"href":"/insights/review-arrival-departure-days","label":"Check the first and last days of the trip"} },
       { heading: "Test the location against traveller needs", paragraphs: ["A lively central district may suit some clients and disturb others. Families may value food and pharmacy access; older travellers may need lifts and level approaches; business travellers may prioritise a reliable commute. Avoid treating location as one universal score."], bullets: ["Walking ability and mobility aids", "Children's ages and daily routines", "Noise sensitivity", "Late-night transport availability", "Nearby meals and essential services"] },
       { heading: "Check the wording used in the proposal", paragraphs: ["Words such as central, nearby and walking distance need context. State an approximate journey, the likely transport mode or the specific area instead of creating an expectation the hotel cannot meet."] },
@@ -64,7 +64,7 @@ export const scheduledArticles: Record<string, Article> = {
     ],
     sections: [
       { heading: "Draw the route before reading the daily detail", paragraphs: ["Write the arrival point, each overnight city and the departure point in order. This simple view makes repeated sectors, geographical reversals and unnecessary returns easier to see."] },
-      { heading: "Separate hotel nights from usable destination time", paragraphs: ["Two nights do not always mean two sightseeing days. A late arrival and early onward departure may leave one short day. Show the client what the allocation delivers rather than relying on the night count alone."] },
+      { heading: "Separate hotel nights from usable destination time", paragraphs: ["Two nights do not always mean two sightseeing days. A late arrival and early onward departure may leave one short day. Show the client what the allocation delivers rather than relying on the night count alone."], link: { href: "/insights/check-hotel-nights-multi-city-itinerary", label: "Reconcile hotel stays with overnight journeys" } },
       { heading: "Account for the full transfer day", paragraphs: ["Door-to-door movement includes packing, check-out, local transport, waiting, the main journey, arrival transfer and check-in. A three-hour train can consume most of a day once these stages are included."] },
       { heading: "Check the weakest connection", paragraphs: ["A route is only as reliable as its least forgiving sector. Review short changes, separate tickets, the last service of the day, seasonal routes and stations that require a transfer across the city."], bullets: ["Minimum connection time", "Reservation requirements", "Luggage handling", "Backup service availability", "Consequences of a missed connection"], link: {"href":"/insights/train-connections-beyond-timetable","label":"Review a train connection beyond the timetable"} },
       { heading: "Match night allocation to the reason for visiting", paragraphs: ["A transit stop, major sightseeing base and resort stay do not need the same allocation. Check whether the promised experiences fit the time available and whether frequent hotel changes undermine the intended pace."] },
@@ -92,7 +92,7 @@ export const scheduledArticles: Record<string, Article> = {
       { heading: "Review the exact room configuration", paragraphs: ["Family room, triple room, connecting rooms and extra bed are not interchangeable. Confirm occupancy limits, bed types, cot availability and whether connecting rooms are guaranteed or merely requested. Explain what the client will actually receive."] },
       { heading: "Match the vehicle to people and luggage", paragraphs: ["A vehicle that seats the passengers may not hold pushchairs, suitcases and child seats. Confirm child-restraint requirements and whether the supplier provides suitable seats. Include transfer duration and rest-stop needs on longer journeys."], link: {"href":"/insights/private-vs-shared-services","label":"Check what private and shared transport includes"} },
       { heading: "Test the day from the youngest traveller's perspective", paragraphs: ["Long queues, late dinners and repeated early starts affect children differently. Check the programme for meal gaps, rest opportunities, toilet access, weather exposure and the ability to leave an activity early."], bullets: ["Back-to-back timed entries", "Long guided visits without breaks", "Late arrival followed by an early start", "Adult-oriented evening programmes", "Activities with height or age restrictions"] },
-      { heading: "Check activity suitability instead of assuming it", paragraphs: ["Family-friendly may describe the destination, not every service. Verify minimum ages, height limits, swimming ability, supervision rules, equipment sizes and the physical effort required."] },
+      { heading: "Check activity suitability instead of assuming it", paragraphs: ["Family-friendly may describe the destination, not every service. Verify minimum ages, height limits, swimming ability, supervision rules, equipment sizes and the physical effort required."], link: { href: "/insights/missing-itinerary-information", label: "Identify missing details before confirming activities" } },
       { heading: "Make inclusions clear", paragraphs: ["State whether child tickets, meals, seats and transfers are included. If an infant travels free but receives no separate seat or meal, that limitation should be visible before booking."] },
       { heading: "Use a family-specific final check", bullets: ["Are ages and dates of birth known?", "Is bedding confirmed?", "Does the vehicle fit luggage and child seats?", "Are activities permitted and suitable?", "Are meals and breaks realistic?", "Can the plan adapt when the family needs to slow down?"], paragraphs: ["A family itinerary should remain enjoyable when ordinary travel friction appears. TourAudit supports this structured review while the consultant applies supplier knowledge and judgement."] }
     ],
@@ -118,7 +118,7 @@ export const scheduledArticles: Record<string, Article> = {
       { heading: "Check timing against the rest of the itinerary", paragraphs: ["Shared timings may be confirmed only shortly before travel and can vary with the route. Avoid placing another fixed service too close to the expected return. For private services, confirm whether the departure time is genuinely flexible or subject to tickets and operating hours."] },
       { heading: "Review luggage and accessibility", paragraphs: ["Shared vehicles may have baggage limits and fixed vehicle types. Private vehicles still require the correct capacity. Confirm wheelchairs, pushchairs, sports equipment and large luggage before treating the transport as suitable."] },
       { heading: "Clarify guide and driver roles", paragraphs: ["A driver may not be licensed or contracted to provide guiding. A meet-and-greet representative may only assist at arrival. Describe roles accurately so the client knows where commentary, escorting and local support begin and end."] },
-      { heading: "State the practical limitations", bullets: ["Pickup window or meeting-point requirement", "Possible stops for other passengers", "Maximum waiting time", "Route and stop flexibility", "Language and guiding inclusion", "Cancellation and no-show rules"], paragraphs: ["Limitations are not negative when they are explained before booking. Clear wording helps the client choose the service that fits their priorities."] },
+      { heading: "State the practical limitations", bullets: ["Pickup window or meeting-point requirement", "Possible stops for other passengers", "Maximum waiting time", "Route and stop flexibility", "Language and guiding inclusion", "Cancellation and no-show rules"], paragraphs: ["Limitations are not negative when they are explained before booking. Clear wording helps the client choose the service that fits their priorities."], link: { href: "/insights/travel-itinerary-meeting-points", label: "Write clear pickup and meeting instructions" } },
       { heading: "Use consistent terminology", paragraphs: ["Check the daily programme, inclusions and supplier notes for contradictions. A service should not be called private in one section and shared in another. If the exact arrangement is pending, label it as unconfirmed rather than filling the gap with an assumption."] }
     ],
     related: [
@@ -142,7 +142,7 @@ export const scheduledArticles: Record<string, Article> = {
       { heading: "Arrival, departure and intercity transport", paragraphs: ["Flight numbers, terminals, train stations and timings connect the itinerary's major parts. Without them, arrival-day activities, transfers and the final departure margin cannot be reviewed reliably."] },
       { heading: "Accommodation details", paragraphs: ["A star category without a hotel name or area is not enough to assess location. Confirm property, room type, occupancy, meal plan, check-in terms, taxes and whether special requests are guaranteed."], link: {"href":"/insights/hotel-location-checks","label":"Review how hotel location affects the daily plan"} },
       { heading: "Activity operating details", paragraphs: ["Review dates, opening patterns, duration, meeting point, ticket type, guide language, age limits and physical requirements. Mark live details that must be reconfirmed closer to travel."] },
-      { heading: "Service scope and responsibility", paragraphs: ["State whether transfers are private or shared, where drivers meet clients, what waiting is included and which services are self-guided. Clarify who handles tickets, reservations and local payments."] },
+      { heading: "Service scope and responsibility", paragraphs: ["State whether transfers are private or shared, where drivers meet clients, what waiting is included and which services are self-guided. Clarify who handles tickets, reservations and local payments."], link: { href: "/insights/itinerary-handover-supplier-confirmations", label: "Match service details to supplier confirmations" } },
       { heading: "Commercial and client-facing inclusions", paragraphs: ["The programme and inclusion list should agree. Check meals, entrances, guides, porterage, city taxes, resort fees, optional activities and gratuities. If a price depends on availability or exchange rates, explain the condition."] },
       { heading: "Decide what blocks sending and what blocks booking", paragraphs: ["Not every unknown has the same urgency. A proposal may be sent with a clearly marked provisional hotel, while a transfer cannot be operated without flight details. Separate information needed now, before confirmation and before travel."] },
       { heading: "A final completeness question", paragraphs: ["Could a client, reservations colleague and local supplier each read this itinerary and understand the same trip? If not, list the missing facts and assumptions before the document moves forward. TourAudit helps surface such gaps; the consultant decides what must be resolved at each stage."] }
@@ -188,6 +188,7 @@ export const scheduledArticles: Record<string, Article> = {
     },
     {
       "heading": "Keep the arrival plan honest",
+      link: { href: "/insights/timed-tickets-flexibility-itinerary", label: "Allow time between a train arrival and a fixed booking" },
       "paragraphs": [
         "Arrival at the station is not arrival at the hotel. Add the onward transfer, luggage arrangements and check-in before assessing whether an afternoon activity fits.",
         "A fixed tour immediately after a rail arrival creates a chain of commitments. If the train is delayed, the tour may be affected too. A flexible afternoon may be a better fit when the client has no reason to accept that pressure."
@@ -233,6 +234,7 @@ export const scheduledArticles: Record<string, Article> = {
     },
     {
       "heading": "Waiting is part of the arrangement",
+      link: { href: "/insights/private-vs-shared-services", label: "Clarify what a private service includes" },
       "paragraphs": [
         "While clients visit an attraction or stop for lunch, the vehicle arrangement still needs to be understood. Does waiting count towards the booked hours? Can the driver leave and return? Are later transfers separately priced?",
         "Confirm these points with the supplier. Avoid describing a vehicle as available throughout the day when only specific transfers are included."
@@ -314,6 +316,7 @@ export const scheduledArticles: Record<string, Article> = {
     },
     {
       "heading": "Leave the client a choice",
+      link: { href: "/insights/why-correct-itineraries-can-be-impractical", label: "Check whether the day suits the client’s preferred pace" },
       "paragraphs": [
         "A proposal does not need to fill every available hour. One important booking and a flexible set of nearby options can produce a more comfortable day than several tightly linked reservations.",
         "Review the schedule against the pace the client asked for. A trip sold as relaxed should give them some freedom to linger, pause or change their mind."
@@ -352,6 +355,7 @@ export const scheduledArticles: Record<string, Article> = {
     },
     {
       "heading": "Compare the details that affect delivery",
+      link: { href: "/insights/missing-itinerary-information", label: "Identify missing booking details before handover" },
       "paragraphs": [
         "Start with travel dates, hotel nights, traveller numbers and room arrangements. Then compare transport sectors, pickup times, meeting points and the scope of sightseeing services.",
         "Look for meaningful differences rather than identical wording. 'Airport transfer' and 'private arrival transfer' might describe the same booking, but they might also conceal an assumption about exclusivity that needs confirmation."
@@ -373,6 +377,7 @@ export const scheduledArticles: Record<string, Article> = {
     },
     {
       "heading": "Hand over the unresolved points clearly",
+      link: { href: "/insights/prioritise-itinerary-review-findings", label: "Decide which outstanding issues to resolve first" },
       "paragraphs": [
         "Some details may still depend on a supplier update. Give those points a clear owner and a next action rather than burying them in a general disclaimer.",
         "Use AI-assisted review to help identify contradictions in the itinerary, but check the actual confirmations yourself. A review cannot establish that a booking exists merely because the document says it does."
@@ -411,6 +416,7 @@ export const scheduledArticles: Record<string, Article> = {
     },
     {
       "heading": "Put important uncertainties in a verification list",
+      link: { href: "/insights/itinerary-handover-supplier-confirmations", label: "Check the latest supplier confirmations before making changes" },
       "paragraphs": [
         "Some observations depend on information that may have changed or is not included in the document. Opening arrangements, access restrictions and service conditions may need confirmation from the relevant operator.",
         "Turn the observation into a specific question. 'Check the attraction' is less useful than identifying the intended visit date and the particular operating detail that needs confirmation. Do not present an unverified concern as an established error."
@@ -425,6 +431,7 @@ export const scheduledArticles: Record<string, Article> = {
     },
     {
       "heading": "Do not add information just to satisfy the review",
+      link: { href: "/insights/how-to-review-a-travel-itinerary-before-sending", label: "Run the final checks before sending the itinerary" },
       "paragraphs": [
         "A proposal and an operational handover serve different purposes. A missing driver contact in an early proposal may be entirely normal; a missing arrangement that prevents a confirmed transfer from working is a different matter.",
         "Add detail when it helps the reader make a decision or complete the journey. Avoid expanding the itinerary with generic warnings that distract from the points requiring action."
