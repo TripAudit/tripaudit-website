@@ -18,7 +18,7 @@ Work through the tasks individually. Day ranges are planning estimates. AI-09 re
 | AI-06 | Commercial discovery pages | 26–40 | Draft · release pending | [Analysis and candidate #37](https://github.com/TripAudit/tripaudit-website/pull/37) |
 | AI-07 | Original worked examples | 41–60 | Draft · release pending | [Worked examples #38](https://github.com/TripAudit/tripaudit-website/pull/38) |
 | AI-08 | Independent coverage | 30–90 | AI-08A sent · monitoring active | [Register and drafts #39](https://github.com/TripAudit/tripaudit-website/pull/39) |
-| AI-09 | Measurement and reporting | 1–90 | In progress · compare 17 Jan 2027 | Baseline and change log |
+| AI-09 | Measurement and reporting | 1–90 | In progress · compare 17 Jan 2027 | [Reporting toolkit #40](https://github.com/TripAudit/tripaudit-website/pull/40) |
 
 Update the row after each review. Use Pending, In progress, Blocked, Deferred or Complete. Log the date, owner, evidence link, decision and next action below. Distinguish a merged change from a verified production release. Keep private figures, reports, customer data and individual prompts containing personal information out of this public repository.
 
@@ -219,3 +219,4 @@ Done when the day-90 review compares results with the baseline and records follo
 | 19 Dec 2026 | Website | AI-07 | [Draft #38](https://github.com/TripAudit/tripaudit-website/pull/38) covers a museum deadline and a four-day Switzerland–Italy itinerary. Timing, links, schema and layouts passed independently and with #37 locally. | Both drafts pending. Keep these examples separate from the original measurement cohort. |
 | 19 Dec 2026 | Independent coverage | AI-08 | [Draft #39](https://github.com/TripAudit/tripaudit-website/pull/39) assesses nine opportunities. Three proposed, five deferred and one excluded. Three unsent drafts use live pages. | No external activity or verified placements from this work. Approval pending. #37 and #38 remain unreleased. |
 | 19 Dec 2026 | Independent coverage | AI-08A | [Register](https://github.com/TripAudit/tripaudit-website/blob/docs/ai-08-independent-coverage/docs/ai-visibility/AI-08.md) updated. TravelAge West and Travel Weekly pitches and Directoury eligibility inquiry verified in Sent. | Daily response and publication monitoring active. No verified placement at dispatch. |
+| 20 Dec 2026 | Measurement | AI-09 | [Draft #40](https://github.com/TripAudit/tripaudit-website/pull/40) checks baseline scopes and fixes the original guide cohort. Individual referral sources and app conversion events remain unverified. | First weekly review 27 Dec. Re-export 21 Nov–18 Dec search data when final. Repeat Gemini 2 Jan and compare 17 Jan 2027. |
