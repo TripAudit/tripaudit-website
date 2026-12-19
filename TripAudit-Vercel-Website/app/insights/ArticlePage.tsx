@@ -1,3 +1,6 @@
+import { notFound } from "next/navigation";
+import JsonLd from "../components/JsonLd";
+import { site, websiteId, organizationId } from "../product";
 import Link from "next/link";
 import { articles, type Article } from "./article-data";
 import { formatPublishDate, isArticlePublished } from "./publication";
@@ -13,12 +16,56 @@ function isArticleLinkAvailable(href: string) {
 export default function ArticlePage({ article }: { article: Article }) {
   const publishDate = formatPublishDate(article.publishDate);
   const currentSlug = Object.entries(articles).find(([, candidate]) => candidate === article)?.[0];
+  if (!currentSlug || !isArticlePublished(article)) notFound();
+
+  const url = site + "/insights/" + currentSlug;
+  const trail = [
+    { name: "Home", item: site + "/" },
+    { name: "Insights", item: site + "/insights" },
+    { name: article.title, item: url },
+  ];
   const otherArticles = Object.entries(articles)
-    .filter(([slug, candidate]) => slug !== currentSlug && isArticlePublished(candidate))
+    .filter(([slug, candidate]) => {
+      const href = `/insights/${slug}`;
+      return slug !== currentSlug && isArticlePublished(candidate)
+        && !article.sections.some(section => section.link?.href === href)
+        && !article.related?.some(item => item.href === href);
+    })
     .sort(([, a], [, b]) => new Date(b.publishDate ?? 0).getTime() - new Date(a.publishDate ?? 0).getTime())
     .slice(0, 3);
 
+  const action = typeof article.cta === "object" ? article.cta : {
+    heading: "Ready to review your itinerary?",
+    text: article.cta ?? "Paste your itinerary without personal details to check for gaps and timing conflicts.",
+    label: "Review my itinerary",
+  };
+
   return <main className="article-page">
+    <JsonLd data={{
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "@id": url + "#article",
+          url,
+          mainEntityOfPage: url,
+          isPartOf: { "@id": websiteId },
+          publisher: { "@id": organizationId },
+          headline: article.title,
+          description: article.description,
+          articleSection: article.category,
+          datePublished: article.publishDate,
+          inLanguage: "en",
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": url + "#breadcrumbs",
+          itemListElement: trail.map((entry, index) => ({
+            "@type": "ListItem", position: index + 1, ...entry,
+          })),
+        },
+      ],
+    }} />
     <SiteHeader />
     <article>
       <div className="article-hero">
@@ -55,10 +102,10 @@ export default function ArticlePage({ article }: { article: Article }) {
           </div>
         </section>
         <aside className="article-cta">
-          <p className="eyebrow">Review before you send</p>
-          <h2>Add a structured second check to your workflow.</h2>
-          <p>{article.cta ?? "TourAudit helps surface potential gaps, conflicts and practical concerns while destination knowledge, live verification and professional judgment stay with you."}</p>
-          <a className="button" href="https://app.touraudit.com/">Review an itinerary with TourAudit <span aria-hidden="true">→</span></a>
+          <p className="eyebrow">TourAudit itinerary review</p>
+          <h2>{action.heading}</h2>
+          <p>{action.text}</p>
+          <a className="button" href="https://app.touraudit.com/">{action.label} <span aria-hidden="true">→</span></a>
         </aside>
       </div>
     </article>

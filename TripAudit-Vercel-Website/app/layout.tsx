@@ -1,9 +1,11 @@
+import JsonLd from "./components/JsonLd";
+import { site, organizationId, websiteId } from "./product";
 import type { Metadata } from "next";
 import "./globals.css";
 import GoogleAnalytics from "./components/GoogleAnalytics";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://www.touraudit.com"),
+  metadataBase: new URL(site),
   title: "TourAudit | Itinerary Quality Control for Travel Consultants",
   description: "TourAudit helps travel consultants identify potential itinerary gaps, conflicts and practical concerns before an itinerary reaches the client.",
   alternates: { canonical: "/" },
@@ -31,19 +33,19 @@ export default function RootLayout({
     "@graph": [
       {
         "@type": "Organization",
-        "@id": "https://www.touraudit.com/#organization",
+        "@id": organizationId,
         name: "TourAudit",
-        url: "https://www.touraudit.com",
-        logo: "https://www.touraudit.com/touraudit-logo-horizontal.svg",
+        url: site,
+        logo: site + "/touraudit-logo-horizontal.svg",
         email: "hello@touraudit.com",
         description: "TourAudit provides AI-assisted itinerary quality control for travel consultants.",
       },
       {
         "@type": "WebSite",
-        "@id": "https://www.touraudit.com/#website",
-        url: "https://www.touraudit.com",
+        "@id": websiteId,
+        url: site,
         name: "TourAudit",
-        publisher: { "@id": "https://www.touraudit.com/#organization" },
+        publisher: { "@id": organizationId },
         inLanguage: "en",
       },
     ],
@@ -52,7 +54,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className="antialiased">
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }} />
+        <JsonLd data={structuredData} />
         {children}
         <GoogleAnalytics />
       </body>

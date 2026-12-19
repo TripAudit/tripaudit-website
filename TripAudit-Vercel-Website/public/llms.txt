@@ -1,0 +1,23 @@
+# TourAudit
+
+> TourAudit is an AI itinerary checker for travel consultants, agencies and tour operators. It helps them review an existing itinerary before sending it to a client.
+
+TourAudit reviews pasted itinerary text for missing details, conflicting dates, hotel night counts, tight connections and unrealistic daily schedules. For example, it can flag a guided tour that starts soon after a flight lands.
+
+The consultant decides what to change. Verify current schedules, availability, closures and supplier terms independently. Remove traveller identifiers and sensitive information before submitting an itinerary.
+
+## Using TourAudit
+
+- [How the review works](https://www.touraudit.com/how-it-works)
+- [What TourAudit checks](https://www.touraudit.com/what-touraudit-reviews)
+- [TourAudit and general AI assistants](https://www.touraudit.com/why-touraudit)
+- [Frequently asked questions and review limits](https://www.touraudit.com/faq)
+- [Privacy and data handling](https://www.touraudit.com/privacy)
+- [Review an itinerary in the TourAudit app](https://app.touraudit.com/)
+
+## Practical guides
+
+- [How to review an itinerary before sending it to a client](https://www.touraudit.com/insights/how-to-review-a-travel-itinerary-before-sending)
+- [Ten common itinerary problems](https://www.touraudit.com/insights/10-common-itinerary-problems)
+- [Worked example of a tight train connection at Spiez](https://www.touraudit.com/insights/interlaken-spiez-train-connection-example)
+- [All itinerary review guides](https://www.touraudit.com/insights)
