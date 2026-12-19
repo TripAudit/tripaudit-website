@@ -12,7 +12,7 @@ Work through the tasks individually. Day ranges are planning estimates. AI-09 re
 |---|---|---|---|---|
 | AI-01 | Read-only technical audit | 1–3 | Complete | [Audit](#audit01) · limits recorded |
 | AI-02 | PRENCH and analytics baseline | 1–3 | Complete · Gemini | [Baseline record](#baseline02) |
-| AI-03 | Crawler access and discovery files | 4–7 | Pending | AI-01 and AI-02 |
+| AI-03 | Crawler access and discovery files | 4–7 | Implemented · release pending | [PR #26](https://github.com/TripAudit/tripaudit-website/pull/26) |
 | AI-04 | Product facts and structured data | 8–14 | Pending | Audit findings |
 | AI-05 | Existing guides and internal links | 15–25 | Pending | Check PR #24 first |
 | AI-06 | Commercial discovery pages | 26–40 | Pending | Content gap analysis |
@@ -109,11 +109,20 @@ ChatGPT, Claude, Perplexity and Microsoft Copilot are untested for Q1–Q8. Name
 
 ## AI-03 · Discovery files
 
-- [ ] Fix demonstrated access or sitemap issues only. Retain valid generated routes. Check for duplicate, redirected, unpublished and private URLs. Preserve existing training choices.
-- [ ] Evaluate a short /llms.txt with a product summary, intended users, supported checks, limits, canonical product links, guides and application entry point. Link only to public information. Avoid duplicating volatile pricing. Check links against published routes.
-- [ ] Record a decision on llms-full.txt and Markdown mirrors. Defer unless a consumer and maintenance benefit are identified.
+- [x] Fix demonstrated access or sitemap issues only. Retain valid generated routes. Check for duplicate, redirected, unpublished and private URLs. Preserve existing training choices.
+- [x] Evaluate a short /llms.txt with a product summary, intended users, supported checks, limits, canonical product links, guides and application entry point. Link only to public information. Avoid duplicating volatile pricing. Check links against published routes.
+- [x] Record a decision on llms-full.txt and Markdown mirrors. Defer unless a consumer and maintenance benefit are identified.
 
 Done when changed routes pass preview and subsequent live checks or a reasoned no-change decision is logged. Treat llms.txt as an experiment. Google Search does not require it and it cannot guarantee recommendations.
+
+### AI-03 verification · 19 December 2026
+
+[PR #26](https://github.com/TripAudit/tripaudit-website/pull/26) adds only public/llms.txt under TripAudit-Vercel-Website. Vercel reported a successful build for 1bf1f02. The committed text matched the local static response (HTTP 200, text/plain). All ten linked pages returned HTTP 200 directly. All nine marketing links were self-canonical sitemap entries. The app root is the sole external entry point.
+
+The branch sitemap function returned the same 33 distinct public URLs as production and no future modification dates. Keep publication filtering and the existing wildcard robots rule unchanged. Keep temporary award pages out pending canonical decisions. For significant future edits, use verified modification dates rather than deployment time. Do not add the text file to the page sitemap. Defer full-text and Markdown copies to avoid maintaining duplicate content without a demonstrated need.
+
+- [ ] Verify /llms.txt, /robots.txt and /sitemap.xml on the protected preview. Direct requests returned Vercel authentication redirects and the connected account could not retrieve the preview. Local static checks do not verify deployed headers.
+- [ ] After release, compare production bytes, content type, sitemap and crawler policy, then log the date for AI-09. No change to production yet.
 
 ## AI-04 · Product facts and structured data
 
@@ -174,3 +183,4 @@ Done when the day-90 review compares results with the baseline and records follo
 | 19 Dec 2026 | Programme planning | AI-01–09 | Draft register prepared. No production changes. | Begin read-only AI-01 |
 | 19 Dec 2026 | Website audit | AI-01 | Read-only findings recorded above. No change deployed. | AI-02 baseline |
 | 19 Dec 2026 | Programme review | AI-02 | Gemini v1 observation recorded privately. Remaining providers untested. | AI-03 discovery files |
+| 19 Dec 2026 | Website | AI-03 | PR #26 implemented and locally checked. | Protected preview and production verification pending |
