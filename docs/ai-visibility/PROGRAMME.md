@@ -14,7 +14,7 @@ Work through the tasks individually. Day ranges are planning estimates. AI-09 re
 | AI-02 | PRENCH and analytics baseline | 1–3 | Complete · Gemini | [Baseline record](#baseline02) |
 | AI-03 | Crawler access and discovery files | 4–7 | Implemented · release pending | [PR #26](https://github.com/TripAudit/tripaudit-website/pull/26) |
 | AI-04 | Product facts and structured data | 8–14 | Implemented · release pending | [PR #27](https://github.com/TripAudit/tripaudit-website/pull/27) |
-| AI-05 | Existing guides and internal links | 15–25 | A audited · B–G pending | [Audit #28](https://github.com/TripAudit/tripaudit-website/pull/28) |
+| AI-05 | Existing guides and internal links | 15–25 | A audited · B proposed · C–G pending | [Audit #28](https://github.com/TripAudit/tripaudit-website/pull/28) · [Copy #29](https://github.com/TripAudit/tripaudit-website/pull/29) |
 | AI-06 | Commercial discovery pages | 26–40 | Pending | Content gap analysis |
 | AI-07 | Original worked examples | 41–60 | Pending | Verified examples |
 | AI-08 | Independent coverage | 30–90 | Pending | Published reference material |
@@ -197,3 +197,4 @@ Done when the day-90 review compares results with the baseline and records follo
 | 19 Dec 2026 | Website | AI-03 | PR #26 implemented and locally checked. | Protected preview and production verification pending |
 | 19 Dec 2026 | Website | AI-04 | [PR #27](https://github.com/TripAudit/tripaudit-website/pull/27) locally verified and Vercel build passed. | Hosted checks and release pending |
 | 19 Dec 2026 | Editorial audit | AI-05A | [PR #28](https://github.com/TripAudit/tripaudit-website/pull/28) reviewed 19 published guides. No website edits. | Review findings before AI-05B. |
+| 19 Dec 2026 | Editorial review | AI-05B | [PR #29](https://github.com/TripAudit/tripaudit-website/pull/29) compares all 19 guides. No edits published. | Review the proposed wording and scope before implementation. |
