@@ -8,6 +8,7 @@ export const dynamic = "force-dynamic";
 const routes = [
   "",
   "/how-it-works",
+  "/tour-operator-itinerary-quality-control",
   "/what-touraudit-reviews",
   "/why-touraudit",
   "/about",

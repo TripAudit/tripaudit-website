@@ -1,3 +1,4 @@
+import { workedExamples } from "./worked-examples";
 import { scheduledArticles } from "./scheduled-articles";
 import { decemberArticles } from "./december-articles";
 
@@ -40,6 +41,7 @@ export const articles: Record<string, Article> = {
       },
     ],
     related: [
+      { href: "/insights/switzerland-italy-itinerary-review", label: "Trace the connection and hotel nights across four days in Switzerland and Italy" },
       { href: "/insights/train-connections-beyond-timetable", label: "How to check a train connection beyond the timetable" },
       { href: "/insights/how-to-review-a-travel-itinerary-before-sending", label: "Follow the full pre-send itinerary review guide" },
       { href: "/what-touraudit-reviews", label: "See what TourAudit reviews" },
@@ -123,4 +125,5 @@ export const articles: Record<string, Article> = {
   },
   ...scheduledArticles,
   ...decemberArticles,
+  ...workedExamples,
 };

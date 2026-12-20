@@ -87,7 +87,8 @@ export default function WhyTourAuditPage() {
 
         <section>
           <h2>7. Why would an experienced travel consultant need TourAudit?</h2>
-          <p>Experience remains essential. TourAudit does not replace it.</p>
+          <p>Use AI to look for inconsistencies in the written plan. Use a manual review to check those details against bookings and the traveller’s preferences.</p>
+          <p>For example, a hotel checkout on Tuesday and a flight on Wednesday may suggest a missing night. If the client has booked an overnight train, confirm the ticket and add the train to the itinerary. Adding another hotel night would be the wrong fix.</p>
           <p>Even experienced consultants can overlook a detail when handling complex itineraries or several enquiries at once. TourAudit provides an additional review that may identify concerns worth investigating. The consultant decides whether each finding is relevant and what action is necessary.</p>
         </section>
 
