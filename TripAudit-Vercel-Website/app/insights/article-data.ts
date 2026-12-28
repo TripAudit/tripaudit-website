@@ -1,3 +1,4 @@
+import { january2027Articles } from "./january-2027-articles";
 import { workedExamples } from "./worked-examples";
 import { scheduledArticles } from "./scheduled-articles";
 import { decemberArticles } from "./december-articles";
@@ -126,4 +127,5 @@ export const articles: Record<string, Article> = {
   ...scheduledArticles,
   ...decemberArticles,
   ...workedExamples,
+  ...january2027Articles,
 };
